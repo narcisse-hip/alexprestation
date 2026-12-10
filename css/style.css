@@ -417,18 +417,23 @@ em { font-style: normal; color: var(--orange); }
 .cbento__card--orange .cbento__go { background: var(--ink); color: #fff; }
 .cbento__card--orange:hover .cbento__go { background: #fff; color: var(--ink); }
 
-/* ================= QUI SUIS-JE ? (12-COL BENTO FROM REFERENCE) ================= */
+/* ================= QUI SUIS-JE ? (COMPACT SINGLE-SCREEN 12-COL BENTO) ================= */
+.section.founder {
+  padding: clamp(2.8rem, 4.8vw, 4rem) 0;
+}
 .founder__bento {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: 16px;
+  gap: 14px;
+  max-width: 1080px;
+  margin-inline: auto;
 }
 .founder__portrait {
   position: relative;
   grid-column: span 5;
   grid-row: span 2;
-  min-height: 460px;
-  border-radius: 30px;
+  min-height: 360px;
+  border-radius: 26px;
   overflow: hidden;
   background: var(--bg-soft);
 }
@@ -436,65 +441,65 @@ em { font-style: normal; color: var(--orange); }
   position: absolute; inset: 0;
   width: 100%; height: 100%;
   object-fit: cover;
-  object-position: 48% 55%;
+  object-position: 50% 58%;
   transition: transform 1.1s var(--ease);
 }
 .founder__portrait:hover img { transform: scale(1.03); }
 .founder__caption {
-  position: absolute; left: 20px; bottom: 20px;
-  padding: 10px 20px; border-radius: 200px;
+  position: absolute; left: 16px; bottom: 16px;
+  padding: 8px 17px; border-radius: 200px;
   background: rgba(0, 0, 0, .48);
   backdrop-filter: blur(22px) saturate(180%);
   -webkit-backdrop-filter: blur(22px) saturate(180%);
   border: 1px solid rgba(255, 255, 255, .35);
-  color: #fff; font-family: var(--f-display); font-size: 14px; font-weight: 500; line-height: 1.4;
+  color: #fff; font-family: var(--f-display); font-size: 13.5px; font-weight: 500; line-height: 1.4;
 }
 
 .founder__bio {
   grid-column: span 7;
-  border-radius: 30px;
+  border-radius: 26px;
   background: var(--bg-soft);
-  padding: clamp(28px, 3.6vw, 44px);
+  padding: clamp(22px, 2.5vw, 30px) clamp(24px, 3vw, 34px);
 }
 .founder__bio .eyebrow { margin-bottom: 0; }
 .founder__title {
   font-family: var(--f-display);
-  font-size: clamp(32px, 3.9vw, 50px);
+  font-size: clamp(26px, 3vw, 38px);
   font-weight: 500;
-  line-height: 1.15;
-  letter-spacing: -1.8px;
+  line-height: 1.12;
+  letter-spacing: -1.4px;
   color: var(--text);
-  margin-top: 18px;
+  margin-top: 10px;
 }
 .founder__lead {
-  margin-top: 18px;
+  margin-top: 10px;
   max-width: 56ch;
-  font-size: clamp(16px, 1.35vw, 18.5px);
+  font-size: clamp(14.8px, 1.18vw, 16px);
   font-weight: 400;
-  line-height: 1.62;
+  line-height: 1.55;
   color: var(--muted);
 }
 .founder__checks {
-  margin-top: 26px;
+  margin-top: 16px;
   display: grid;
-  gap: 12px;
+  gap: 8px;
 }
 .founder__checks li {
-  display: flex; align-items: center; gap: 12px;
-  font-size: 15.5px; color: var(--text);
+  display: flex; align-items: center; gap: 10px;
+  font-size: 14.5px; color: var(--text);
 }
 .founder__checks li span {
-  width: 24px; height: 24px; flex: none;
+  width: 21px; height: 21px; flex: none;
   border-radius: 50%;
   display: grid; place-items: center;
   background: var(--orange); color: #fff;
 }
-.founder__checks li svg { width: 14px; height: 14px; stroke-width: 2.5; }
-.founder__cta-wrap { margin-top: 34px; }
+.founder__checks li svg { width: 12.5px; height: 12.5px; stroke-width: 2.5; }
+.founder__cta-wrap { margin-top: 20px; }
 .founder__btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-  padding: 13px 36px; border-radius: 200px;
-  font-family: var(--f-display); font-size: 16px; font-weight: 500; letter-spacing: .01em;
+  padding: 10px 28px; border-radius: 200px;
+  font-family: var(--f-display); font-size: 14.8px; font-weight: 500; letter-spacing: .01em;
   background-color: var(--ink); color: #fff;
   background-image: linear-gradient(rgba(255,255,255,.14), rgba(255,255,255,0));
   box-shadow: inset 0 1px 0 rgba(255,255,255,.35);
@@ -506,28 +511,28 @@ em { font-style: normal; color: var(--orange); }
   grid-column: span 3;
   display: grid;
   grid-template-columns: 1fr;
-  gap: 16px;
+  gap: 14px;
 }
 .founder__stat {
   display: flex; flex-direction: column-reverse; justify-content: flex-end;
-  border-radius: 30px;
+  border-radius: 26px;
   background: var(--bg-soft);
-  padding: 28px;
+  padding: 18px 22px;
 }
-.founder__stat dt { margin-top: 8px; font-size: 15px; color: var(--muted); }
+.founder__stat dt { margin-top: 4px; font-size: 13.5px; color: var(--muted); }
 .founder__stat dd {
   font-family: var(--f-display);
-  font-size: 46px; font-weight: 500; line-height: 1;
-  letter-spacing: -2px; color: var(--orange);
+  font-size: 36px; font-weight: 500; line-height: 1;
+  letter-spacing: -1.5px; color: var(--orange);
 }
 
 .founder__promo {
   position: relative; overflow: hidden;
   grid-column: span 4;
-  min-height: 300px;
-  border-radius: 30px;
+  min-height: 205px;
+  border-radius: 26px;
   background: var(--orange);
-  padding: 32px;
+  padding: 22px 24px;
   color: #fff;
   display: flex; flex-direction: column;
 }
@@ -535,33 +540,33 @@ em { font-style: normal; color: var(--orange); }
   position: relative; z-index: 2;
   max-width: 11ch;
   font-family: var(--f-display);
-  font-size: 27px; font-weight: 500; line-height: 1.08; letter-spacing: -1px;
+  font-size: 22px; font-weight: 500; line-height: 1.08; letter-spacing: -.8px;
 }
 .founder__promo-sub {
   position: relative; z-index: 2;
-  margin-top: 12px;
+  margin-top: 8px;
   max-width: 15ch;
-  font-size: 15px; line-height: 1.38;
+  font-size: 13.8px; line-height: 1.36;
   color: rgba(255,255,255,.94);
 }
 .founder__promo-arrow {
   position: relative; z-index: 2;
   margin-top: auto;
-  width: 48px; height: 48px; border-radius: 50%;
+  width: 40px; height: 40px; border-radius: 50%;
   display: grid; place-items: center;
   background: var(--ink); color: var(--orange);
   transition: transform .35s var(--ease), background .3s, color .3s;
 }
-.founder__promo-arrow svg { width: 20px; height: 20px; transition: transform .35s var(--ease); }
+.founder__promo-arrow svg { width: 17px; height: 17px; transition: transform .35s var(--ease); }
 .founder__promo:hover .founder__promo-arrow svg { transform: translate(2px, -2px); }
 .founder__promo-img {
   position: absolute;
-  right: -14px; bottom: 0;
+  right: -10px; bottom: 0;
   height: 98%; width: auto; max-width: none;
   pointer-events: none;
   transition: transform .5s var(--ease);
 }
-.founder__promo:hover .founder__promo-img { transform: translateY(-6px); }
+.founder__promo:hover .founder__promo-img { transform: translateY(-5px); }
 
 /* ================= TESTIMONIALS (2 CROSSED MARQUEE ROWS) ================= */
 .testimonials { overflow: hidden; }
