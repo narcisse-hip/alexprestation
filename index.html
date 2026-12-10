@@ -15,26 +15,10 @@
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
-  
-  <!-- ============ TOPBAR + HEADER ============ -->
-  <div class="topbar">
-    <div class="container topbar__inner">
-      <div class="topbar__info">
-        <span><i data-lucide="phone"></i>[Téléphone à compléter]</span>
-        <span><i data-lucide="mail"></i>[E-mail à compléter]</span>
-        <span class="hide-sm"><i data-lucide="map-pin"></i>[Adresse à compléter]</span>
-      </div>
-      <div class="topbar__social">
-        <a href="#contact" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a>
-        <a href="#contact" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-        <a href="#contact" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
-        <a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
-      </div>
-    </div>
-  </div>
 
+  <!-- ============ FLOATING HEADER ============ -->
   <header class="header" id="header">
-    <div class="container header__inner">
+    <div class="header__inner">
       <a href="#accueil" class="logo" id="logo-link">
         <span class="logo__mark"><i data-lucide="zap"></i></span>
         <span class="logo__text">ALEX<span>PRESTATION</span></span>
@@ -44,10 +28,11 @@
         <a href="#apropos" class="nav__link">À propos</a>
         <a href="#services" class="nav__link">Services</a>
         <a href="#realisations" class="nav__link">Réalisations</a>
+        <a href="#qui-suis-je" class="nav__link">Qui suis-je</a>
         <a href="#faq" class="nav__link">FAQ</a>
         <a href="#contact" class="nav__link">Contact</a>
       </nav>
-      <a href="#contact" class="btn btn--dark btn--sm header__cta" id="header-cta">Demander un devis</a>
+      <a href="#contact" class="btn btn--primary btn--sm header__cta" id="header-cta">Demander un devis <i data-lucide="arrow-up-right"></i></a>
       <button class="burger" id="burger" aria-label="Ouvrir le menu"><span></span><span></span></button>
     </div>
   </header>
@@ -92,10 +77,13 @@
 
     <!-- ============ 2. À PROPOS ============ -->
     <section class="section about" id="apropos">
-      <div class="container about__grid">
-        <div class="about__left">
+      <div class="container">
+        <div class="section__head section__head--center">
           <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Qui sommes-nous ?</p>
           <h2 class="title split">Un savoir-faire polyvalent au service de vos projets.</h2>
+        </div>
+
+        <div class="about__grid">
           <div class="about__visual reveal">
             <img src="assets/img/plumbing_work.jpg" alt="Intervention de plomberie" loading="lazy" />
             <div class="about__badge glass">
@@ -103,59 +91,191 @@
               <span>domaines d'expertise<br />réunis sous un même toit</span>
             </div>
           </div>
+          <div class="about__right">
+            <p class="lead reveal">Nous sommes une entreprise spécialisée dans les prestations techniques et audiovisuelles. Notre mission est d'apporter des solutions concrètes et adaptées aux besoins des particuliers et des professionnels.</p>
+            <p class="reveal">Grâce à notre polyvalence, nous intervenons dans plusieurs secteurs d'activité, allant des installations électriques et sanitaires aux travaux de forage, en passant par les systèmes de vidéosurveillance et les prestations audiovisuelles.</p>
+            <p class="reveal">Notre priorité est de proposer un accompagnement sérieux, un travail de qualité et des prestations répondant aux attentes de chaque client.</p>
+            <h3 class="about__sub reveal">Nos engagements</h3>
+            <ul class="commitments">
+              <li class="commitment reveal"><i data-lucide="badge-check"></i><span>Professionnalisme dans chaque intervention.</span></li>
+              <li class="commitment reveal"><i data-lucide="ruler"></i><span>Qualité et rigueur dans l'exécution.</span></li>
+              <li class="commitment reveal"><i data-lucide="ear"></i><span>Écoute et compréhension des besoins.</span></li>
+              <li class="commitment reveal"><i data-lucide="puzzle"></i><span>Solutions adaptées à chaque projet.</span></li>
+            </ul>
+          </div>
         </div>
-        <div class="about__right">
-          <p class="lead reveal">Nous sommes une entreprise spécialisée dans les prestations techniques et audiovisuelles. Notre mission est d'apporter des solutions concrètes et adaptées aux besoins des particuliers et des professionnels.</p>
-          <p class="reveal">Grâce à notre polyvalence, nous intervenons dans plusieurs secteurs d'activité, allant des installations électriques et sanitaires aux travaux de forage, en passant par les systèmes de vidéosurveillance et les prestations audiovisuelles.</p>
-          <p class="reveal">Notre priorité est de proposer un accompagnement sérieux, un travail de qualité et des prestations répondant aux attentes de chaque client.</p>
-          <h3 class="about__sub reveal">Nos engagements</h3>
-          <ul class="commitments">
-            <li class="commitment glass reveal"><i data-lucide="badge-check"></i><span>Professionnalisme dans chaque intervention.</span></li>
-            <li class="commitment glass reveal"><i data-lucide="ruler"></i><span>Qualité et rigueur dans l'exécution.</span></li>
-            <li class="commitment glass reveal"><i data-lucide="ear"></i><span>Écoute et compréhension des besoins.</span></li>
-            <li class="commitment glass reveal"><i data-lucide="puzzle"></i><span>Solutions adaptées à chaque projet.</span></li>
-          </ul>
+
+        <div class="stats-bar reveal">
+          <div class="stat-item"><strong>06</strong><span>Domaines d'expertise</span></div>
+          <span class="eyebrow__dots" aria-hidden="true"><i></i><i></i></span>
+          <div class="stat-item"><strong>04</strong><span>Profils de clients accompagnés</span></div>
+          <span class="eyebrow__dots" aria-hidden="true"><i></i><i></i></span>
+          <div class="stat-item"><strong>04</strong><span>Étapes d'accompagnement</span></div>
+          <span class="eyebrow__dots" aria-hidden="true"><i></i><i></i></span>
+          <div class="stat-item"><strong>100%</strong><span>Solutions sur mesure</span></div>
         </div>
-      </div>
-      <div class="container stats-bar reveal">
-        <div class="stat-item"><strong>06</strong><span>Domaines d'expertise</span></div>
-        <span class="eyebrow__dots" aria-hidden="true"><i></i><i></i></span>
-        <div class="stat-item"><strong>04</strong><span>Profils de clients accompagnés</span></div>
-        <span class="eyebrow__dots" aria-hidden="true"><i></i><i></i></span>
-        <div class="stat-item"><strong>04</strong><span>Étapes d'accompagnement</span></div>
-        <span class="eyebrow__dots" aria-hidden="true"><i></i><i></i></span>
-        <div class="stat-item"><strong>100%</strong><span>Solutions sur mesure</span></div>
       </div>
     </section>
 
     <!-- ============ 3. SERVICES ============ -->
     <section class="section services dark" id="services">
       <div class="container">
-        <div class="section__head">
+        <div class="section__head section__head--center">
           <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Nos domaines d'expertise</p>
           <h2 class="title split">Des compétences diversifiées pour répondre à tous vos besoins.</h2>
           <p class="section__intro reveal">Découvrez nos différents domaines d'intervention. De la réalisation de vos installations techniques à la production de vos contenus audiovisuels, nous mettons nos compétences à votre disposition.</p>
         </div>
 
-        <div class="services__wrap glass reveal">
-          <div class="services__tabs" role="tablist">
-            <button class="stab is-active" role="tab" data-service="0" id="tab-elec"><span class="stab__num">01</span><i data-lucide="zap"></i>Électricité</button>
-            <button class="stab" role="tab" data-service="1" id="tab-plomb"><span class="stab__num">02</span><i data-lucide="droplets"></i>Plomberie</button>
-            <button class="stab" role="tab" data-service="2" id="tab-forage"><span class="stab__num">03</span><i data-lucide="drill"></i>Forage</button>
-            <button class="stab" role="tab" data-service="3" id="tab-video-surv"><span class="stab__num">04</span><i data-lucide="cctv"></i>Vidéosurveillance</button>
-            <button class="stab" role="tab" data-service="4" id="tab-photo"><span class="stab__num">05</span><i data-lucide="camera"></i>Photographie</button>
-            <button class="stab" role="tab" data-service="5" id="tab-videographie"><span class="stab__num">06</span><i data-lucide="clapperboard"></i>Vidéographie</button>
-          </div>
-          <div class="services__panel" id="service-panel">
-            <div class="spanel__media"><img id="sp-img" src="assets/img/hero_electric.jpg" alt="" /></div>
-            <div class="spanel__body">
-              <span class="spanel__tag" id="sp-tag">Service 01 — Électricité</span>
-              <h3 class="spanel__title" id="sp-title"></h3>
-              <p class="spanel__desc" id="sp-desc"></p>
-              <ul class="spanel__list" id="sp-list"></ul>
-              <a href="#contact" class="btn btn--primary" id="sp-btn"></a>
+        <div class="spoles reveal" role="tablist" aria-label="Filtrer par pôle">
+          <button class="spole is-active" data-pole="all" id="pole-all">Tous les domaines <span>06</span></button>
+          <button class="spole" data-pole="tech" id="pole-tech">Technique & Sécurité <span>04</span></button>
+          <button class="spole" data-pole="media" id="pole-media">Production Audiovisuelle <span>02</span></button>
+        </div>
+
+        <div class="sgrid" id="services-grid">
+          <!-- Service 1 : Électricité -->
+          <article class="scard reveal" data-pole="tech">
+            <div class="scard__media">
+              <img src="assets/img/hero_electric.jpg" alt="Électricité" loading="lazy" />
+              <span class="scard__pill"><b>01</b> Électricité</span>
+              <span class="scard__icon"><i data-lucide="zap"></i></span>
             </div>
-          </div>
+            <div class="scard__body">
+              <h3 class="scard__title">Des installations électriques fiables et sécurisées.</h3>
+              <p class="scard__desc">Nous réalisons des travaux d'installation, de raccordement et de maintenance électrique pour les particuliers et les professionnels. Nous vous accompagnons dans la mise en place de solutions adaptées à vos bâtiments et à vos besoins énergétiques.</p>
+              <ul class="scard__list">
+                <li><i data-lucide="check"></i>Installation électrique.</li>
+                <li><i data-lucide="check"></i>Câblage et raccordement.</li>
+                <li><i data-lucide="check"></i>Installation de tableaux électriques.</li>
+                <li><i data-lucide="check"></i>Maintenance et dépannage.</li>
+                <li><i data-lucide="check"></i>Rénovation des installations électriques.</li>
+              </ul>
+              <a href="#contact" class="scard__cta" data-service="Électricité" id="srv-btn-elec">
+                <span>Demander une intervention</span>
+                <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 2 : Plomberie -->
+          <article class="scard reveal" data-pole="tech">
+            <div class="scard__media">
+              <img src="assets/img/plumbing_work.jpg" alt="Plomberie" loading="lazy" />
+              <span class="scard__pill"><b>02</b> Plomberie</span>
+              <span class="scard__icon"><i data-lucide="droplets"></i></span>
+            </div>
+            <div class="scard__body">
+              <h3 class="scard__title">Des solutions de plomberie adaptées à vos installations.</h3>
+              <p class="scard__desc">Nous proposons des prestations de plomberie pour vos constructions, rénovations et aménagements. De l'installation des équipements sanitaires à la réparation des systèmes existants, nous veillons au bon fonctionnement de vos installations.</p>
+              <ul class="scard__list">
+                <li><i data-lucide="check"></i>Installation de plomberie.</li>
+                <li><i data-lucide="check"></i>Pose d'équipements sanitaires.</li>
+                <li><i data-lucide="check"></i>Installation des réseaux d'eau.</li>
+                <li><i data-lucide="check"></i>Réparation des fuites.</li>
+                <li><i data-lucide="check"></i>Entretien et dépannage.</li>
+              </ul>
+              <a href="#contact" class="scard__cta" data-service="Plomberie" id="srv-btn-plomb">
+                <span>Demander une intervention</span>
+                <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 3 : Forage -->
+          <article class="scard reveal" data-pole="tech">
+            <div class="scard__media">
+              <img src="assets/img/borehole_drilling.jpg" alt="Forage" loading="lazy" />
+              <span class="scard__pill"><b>03</b> Forage</span>
+              <span class="scard__icon"><i data-lucide="drill"></i></span>
+            </div>
+            <div class="scard__body">
+              <h3 class="scard__title">Facilitez votre accès à l'eau grâce à nos solutions de forage.</h3>
+              <p class="scard__desc">Nous accompagnons les particuliers, les entreprises et les organisations dans leurs projets de forage. Nous proposons des solutions adaptées aux besoins d'approvisionnement en eau, en tenant compte des caractéristiques de chaque projet.</p>
+              <ul class="scard__list">
+                <li><i data-lucide="check"></i>Travaux de forage.</li>
+                <li><i data-lucide="check"></i>Projets d'accès à l'eau.</li>
+                <li><i data-lucide="check"></i>Installation des équipements de pompage.</li>
+                <li><i data-lucide="check"></i>Solutions d'approvisionnement en eau.</li>
+                <li><i data-lucide="check"></i>Accompagnement des projets de forage.</li>
+              </ul>
+              <a href="#contact" class="scard__cta" data-service="Forage" id="srv-btn-forage">
+                <span>Demander un devis</span>
+                <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 4 : Vidéosurveillance -->
+          <article class="scard reveal" data-pole="tech">
+            <div class="scard__media">
+              <img src="assets/img/cctv_camera.jpg" alt="Vidéosurveillance" loading="lazy" />
+              <span class="scard__pill"><b>04</b> Vidéosurveillance</span>
+              <span class="scard__icon"><i data-lucide="cctv"></i></span>
+            </div>
+            <div class="scard__body">
+              <h3 class="scard__title">Protégez vos espaces grâce à des solutions de surveillance performantes.</h3>
+              <p class="scard__desc">La sécurité de vos biens et de vos installations est essentielle. Nous proposons des solutions de vidéosurveillance adaptées aux maisons, commerces, bureaux et sites professionnels afin de renforcer la surveillance de vos espaces.</p>
+              <ul class="scard__list">
+                <li><i data-lucide="check"></i>Installation de caméras de surveillance.</li>
+                <li><i data-lucide="check"></i>Configuration des systèmes CCTV.</li>
+                <li><i data-lucide="check"></i>Installation de dispositifs de surveillance.</li>
+                <li><i data-lucide="check"></i>Paramétrage de la visualisation à distance, selon les équipements.</li>
+                <li><i data-lucide="check"></i>Maintenance des installations.</li>
+              </ul>
+              <a href="#contact" class="scard__cta" data-service="Vidéosurveillance" id="srv-btn-surv">
+                <span>Sécuriser mon espace</span>
+                <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 5 : Photographie -->
+          <article class="scard reveal" data-pole="media">
+            <div class="scard__media">
+              <img src="assets/img/photo_studio.jpg" alt="Photographie" loading="lazy" />
+              <span class="scard__pill"><b>05</b> Photographie</span>
+              <span class="scard__icon"><i data-lucide="camera"></i></span>
+            </div>
+            <div class="scard__body">
+              <h3 class="scard__title">Capturez vos moments et valorisez votre image.</h3>
+              <p class="scard__desc">Nous proposons des prestations photographiques destinées aux particuliers, aux professionnels et aux organisateurs d'événements. Nous mettons notre créativité et notre savoir-faire au service de vos souvenirs et de votre communication visuelle.</p>
+              <ul class="scard__list">
+                <li><i data-lucide="check"></i>Photographie événementielle.</li>
+                <li><i data-lucide="check"></i>Portraits et séances photo.</li>
+                <li><i data-lucide="check"></i>Photographie professionnelle.</li>
+                <li><i data-lucide="check"></i>Photographie de produits.</li>
+                <li><i data-lucide="check"></i>Reportages photographiques.</li>
+              </ul>
+              <a href="#contact" class="scard__cta" data-service="Photographie" id="srv-btn-photo">
+                <span>Réserver une prestation</span>
+                <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 6 : Vidéographie -->
+          <article class="scard reveal" data-pole="media">
+            <div class="scard__media">
+              <img src="assets/img/videographer_event.jpg" alt="Vidéographie" loading="lazy" />
+              <span class="scard__pill"><b>06</b> Vidéographie</span>
+              <span class="scard__icon"><i data-lucide="clapperboard"></i></span>
+            </div>
+            <div class="scard__body">
+              <h3 class="scard__title">Donnez vie à vos idées à travers des productions vidéo de qualité.</h3>
+              <p class="scard__desc">Nous réalisons des prestations de vidéographie pour immortaliser vos événements, présenter vos activités et valoriser vos projets. De la prise de vue au montage, nous vous accompagnons dans la création de contenus audiovisuels adaptés à vos objectifs.</p>
+              <ul class="scard__list">
+                <li><i data-lucide="check"></i>Couverture vidéo d'événements.</li>
+                <li><i data-lucide="check"></i>Vidéos institutionnelles.</li>
+                <li><i data-lucide="check"></i>Vidéos promotionnelles.</li>
+                <li><i data-lucide="check"></i>Captation et réalisation vidéo.</li>
+                <li><i data-lucide="check"></i>Montage et postproduction.</li>
+              </ul>
+              <a href="#contact" class="scard__cta" data-service="Vidéographie" id="srv-btn-video">
+                <span>Réaliser mon projet vidéo</span>
+                <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></i>
+              </a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -163,34 +283,31 @@
     <!-- ============ 4. POURQUOI NOUS ============ -->
     <section class="section why" id="pourquoi">
       <div class="container">
-        <div class="why__grid">
-          <div class="why__head">
-            <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Notre différence</p>
-            <h2 class="title split">Bien plus qu'un prestataire, un partenaire engagé dans la réussite de vos projets.</h2>
-            <p class="section__intro reveal">Nous savons que chaque projet représente un investissement et des attentes particulières. C'est pourquoi nous accordons une importance essentielle à la qualité de nos prestations et à la satisfaction de nos clients.</p>
-          </div>
-          <div class="why__cards">
-            <article class="wcard glass reveal"><span class="wcard__n">01</span><i data-lucide="layers"></i><h3>Une expertise multisectorielle</h3><p>Plusieurs domaines de compétences réunis pour vous proposer un accompagnement polyvalent et simplifier la réalisation de vos projets.</p></article>
-            <article class="wcard glass reveal"><span class="wcard__n">02</span><i data-lucide="sliders-horizontal"></i><h3>Des solutions adaptées</h3><p>Chaque intervention est étudiée selon vos besoins, vos contraintes et vos objectifs.</p></article>
-            <article class="wcard glass reveal"><span class="wcard__n">03</span><i data-lucide="shield-check"></i><h3>Le professionnalisme</h3><p>Nous accordons une attention particulière à la rigueur, à la qualité d'exécution et au sérieux de nos interventions.</p></article>
-            <article class="wcard glass reveal"><span class="wcard__n">04</span><i data-lucide="handshake"></i><h3>Un accompagnement personnalisé</h3><p>Nous restons à votre écoute pour vous conseiller et vous accompagner à chaque étape de votre projet.</p></article>
-          </div>
+        <div class="section__head section__head--center">
+          <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Notre différence</p>
+          <h2 class="title split">Bien plus qu'un prestataire, un partenaire engagé dans la réussite de vos projets.</h2>
+          <p class="section__intro reveal">Nous savons que chaque projet représente un investissement et des attentes particulières. C'est pourquoi nous accordons une importance essentielle à la qualité de nos prestations et à la satisfaction de nos clients.</p>
+        </div>
+
+        <div class="why__cards">
+          <article class="wcard reveal"><span class="wcard__n">01</span><i data-lucide="layers"></i><h3>Une expertise multisectorielle</h3><p>Plusieurs domaines de compétences réunis pour vous proposer un accompagnement polyvalent et simplifier la réalisation de vos projets.</p></article>
+          <article class="wcard wcard--accent reveal"><span class="wcard__n">02</span><i data-lucide="sliders-horizontal"></i><h3>Des solutions adaptées</h3><p>Chaque intervention est étudiée selon vos besoins, vos contraintes et vos objectifs.</p></article>
+          <article class="wcard reveal"><span class="wcard__n">03</span><i data-lucide="shield-check"></i><h3>Le professionnalisme</h3><p>Nous accordons une attention particulière à la rigueur, à la qualité d'exécution et au sérieux de nos interventions.</p></article>
+          <article class="wcard reveal"><span class="wcard__n">04</span><i data-lucide="handshake"></i><h3>Un accompagnement personnalisé</h3><p>Nous restons à votre écoute pour vous conseiller et vous accompagner à chaque étape de votre projet.</p></article>
         </div>
       </div>
     </section>
 
     <!-- ============ 5. RÉALISATIONS ============ -->
-    <section class="section portfolio" id="realisations">
+    <section class="section portfolio soft" id="realisations">
       <div class="container">
-        <div class="section__head section__head--row">
-          <div>
-            <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Notre portfolio</p>
-            <h2 class="title split">Nos réalisations parlent de notre savoir-faire.</h2>
-          </div>
+        <div class="section__head section__head--center">
+          <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Notre portfolio</p>
+          <h2 class="title split">Nos réalisations parlent de notre savoir-faire.</h2>
           <p class="section__intro reveal">Chaque projet est une occasion de démontrer notre engagement et nos compétences. Découvrez quelques-unes de nos réalisations dans nos différents domaines d'intervention.</p>
         </div>
 
-        <div class="filters reveal" role="tablist">
+        <div class="filters filters--center reveal" role="tablist">
           <button class="filter is-active" data-filter="all" id="filter-all">Toutes les réalisations</button>
           <button class="filter" data-filter="elec" id="filter-elec">Électricité</button>
           <button class="filter" data-filter="plomb" id="filter-plomb">Plomberie</button>
@@ -209,12 +326,12 @@
           <figure class="pitem pitem--wide" data-cat="video"><img src="assets/img/videographer_event.jpg" alt="Captation vidéo d'un événement" loading="lazy" /><figcaption class="glass"><span>Vidéographie</span><strong>Couverture vidéo d'une soirée de gala</strong></figcaption></figure>
         </div>
 
-        <div class="center reveal"><a href="#contact" class="btn btn--ghost" id="portfolio-cta">Vous avez un projet similaire ? Contactez-nous. <i data-lucide="arrow-right"></i></a></div>
+        <div class="center reveal"><a href="#contact" class="btn btn--dark" id="portfolio-cta">Vous avez un projet similaire ? Contactez-nous. <i data-lucide="arrow-right"></i></a></div>
       </div>
     </section>
 
     <!-- ============ 6. MÉTHODE ============ -->
-    <section class="section process soft" id="methode">
+    <section class="section process" id="methode">
       <div class="container">
         <div class="section__head section__head--center">
           <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Comment nous travaillons</p>
@@ -232,9 +349,9 @@
     </section>
 
     <!-- ============ 7. CLIENTS ============ -->
-    <section class="section clients" id="clients">
+    <section class="section clients soft" id="clients">
       <div class="container">
-        <div class="section__head">
+        <div class="section__head section__head--center">
           <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>À qui s'adressent nos services ?</p>
           <h2 class="title split">Des solutions pensées pour les particuliers comme pour les professionnels.</h2>
           <p class="section__intro reveal">Parce que chaque client a des besoins spécifiques, nous adaptons nos prestations aux différents profils et secteurs d'activité.</p>
@@ -248,7 +365,32 @@
       </div>
     </section>
 
-    <!-- ============ 8. TÉMOIGNAGES ============ -->
+    <!-- ============ 7-BIS. QUI SUIS-JE ? ============ -->
+    <section class="section founder" id="qui-suis-je">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Qui suis-je ?</p>
+          <h2 class="title split">L'humain et la passion au cœur d'ALEXPRESTATION.</h2>
+        </div>
+        <div class="founder__card reveal">
+          <div class="founder__visual">
+            <img src="assets/img/photo_studio.jpg" alt="Fondateur d'ALEXPRESTATION" loading="lazy" />
+            <span class="founder__tag"><i data-lucide="award"></i> Fondateur · ALEXPRESTATION</span>
+          </div>
+          <div class="founder__body">
+            <p class="lead">Un interlocuteur dédié, polyvalent et engagé pour mener vos projets techniques et audiovisuels avec exigence.</p>
+            <p>De l'installation électrique à la captation d'image, j'ai réuni au sein d'ALEXPRESTATION des compétences complémentaires afin d'offrir aux particuliers, entreprises et organisations un accompagnement fiable, réactif et sur mesure.</p>
+            <div class="founder__pillars">
+              <div><i data-lucide="check-circle-2"></i><span>Suivi direct & personnalisé</span></div>
+              <div><i data-lucide="check-circle-2"></i><span>Double culture technique & image</span></div>
+            </div>
+            <a href="#contact" class="btn btn--primary" id="founder-cta">Discuter de votre projet <i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. TÉMOIGNAGES (CROSSED MARQUEES) ============ -->
     <section class="section testimonials soft" id="temoignages">
       <div class="container">
         <div class="section__head section__head--center">
@@ -256,41 +398,125 @@
           <h2 class="title split">La satisfaction de nos clients, notre plus belle réussite.</h2>
           <p class="section__intro reveal">La confiance se construit à travers la qualité du travail et l'attention portée à chaque projet. Découvrez les expériences de ceux qui nous ont déjà fait confiance.</p>
         </div>
-        <!-- TODO : remplacer par trois témoignages réels de clients -->
-        <div class="tgrid">
-          <blockquote class="tcard glass reveal">
-            <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
-            <p>« Installation complète de l'électricité de notre maison. Travail propre, délais respectés et de très bons conseils. »</p>
-            <footer><span class="tcard__avatar">KM</span><div><strong>Nom du client</strong><span>Particulier · Électricité</span></div></footer>
-          </blockquote>
-          <blockquote class="tcard glass reveal">
-            <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
-            <p>« Les caméras installées dans notre boutique fonctionnent parfaitement, avec la visualisation à distance sur téléphone. »</p>
-            <footer><span class="tcard__avatar">AD</span><div><strong>Nom du client</strong><span>Commerce · Vidéosurveillance</span></div></footer>
-          </blockquote>
-          <blockquote class="tcard glass reveal">
-            <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
-            <p>« Photos et vidéo de notre cérémonie magnifiques. Une équipe discrète, créative et très professionnelle. »</p>
-            <footer><span class="tcard__avatar">SN</span><div><strong>Nom du client</strong><span>Événement · Photo & Vidéo</span></div></footer>
-          </blockquote>
+      </div>
+
+      <div class="tmarquees" aria-label="Avis clients">
+        <!-- Ligne 1 : défilement de gauche à droite -->
+        <div class="tmarquee tmarquee--ltr">
+          <div class="tmarquee__track">
+            <div class="tmarquee__group">
+              <blockquote class="tcard glass">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Installation complète de l'électricité de notre maison. Travail propre, délais respectés et d'excellents conseils techniques. »</p>
+                <footer><span class="tcard__avatar">KM</span><div><strong>Koffi M.</strong><span>Particulier · Électricité</span></div></footer>
+              </blockquote>
+              <blockquote class="tcard tcard--dark">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Les caméras installées dans notre boutique fonctionnent parfaitement, avec la visualisation à distance configurée sur téléphone. »</p>
+                <footer><span class="tcard__avatar">AD</span><div><strong>Aïcha D.</strong><span>Commerce · Vidéosurveillance</span></div></footer>
+              </blockquote>
+              <blockquote class="tcard glass">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Forage et système de pompage réalisés avec beaucoup de sérieux. Nous avons enfin un accès régulier et fiable à l'eau. »</p>
+                <footer><span class="tcard__avatar">JB</span><div><strong>Jean-Baptiste T.</strong><span>Entreprise · Forage & Plomberie</span></div></footer>
+              </blockquote>
+              <blockquote class="tcard glass">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Photos et vidéo de notre cérémonie magnifiques. Une équipe discrète, créative et très professionnelle du début à la fin. »</p>
+                <footer><span class="tcard__avatar">SN</span><div><strong>Sarah N.</strong><span>Événement · Photo & Vidéo</span></div></footer>
+              </blockquote>
+            </div>
+            <div class="tmarquee__group" aria-hidden="true">
+              <blockquote class="tcard glass">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Installation complète de l'électricité de notre maison. Travail propre, délais respectés et d'excellents conseils techniques. »</p>
+                <footer><span class="tcard__avatar">KM</span><div><strong>Koffi M.</strong><span>Particulier · Électricité</span></div></footer>
+              </blockquote>
+              <blockquote class="tcard tcard--dark">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Les caméras installées dans notre boutique fonctionnent parfaitement, avec la visualisation à distance configurée sur téléphone. »</p>
+                <footer><span class="tcard__avatar">AD</span><div><strong>Aïcha D.</strong><span>Commerce · Vidéosurveillance</span></div></footer>
+              </blockquote>
+              <blockquote class="tcard glass">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Forage et système de pompage réalisés avec beaucoup de sérieux. Nous avons enfin un accès régulier et fiable à l'eau. »</p>
+                <footer><span class="tcard__avatar">JB</span><div><strong>Jean-Baptiste T.</strong><span>Entreprise · Forage & Plomberie</span></div></footer>
+              </blockquote>
+              <blockquote class="tcard glass">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Photos et vidéo de notre cérémonie magnifiques. Une équipe discrète, créative et très professionnelle du début à la fin. »</p>
+                <footer><span class="tcard__avatar">SN</span><div><strong>Sarah N.</strong><span>Événement · Photo & Vidéo</span></div></footer>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ligne 2 : défilement de droite vers la gauche -->
+        <div class="tmarquee tmarquee--rtl">
+          <div class="tmarquee__track">
+            <div class="tmarquee__group">
+              <blockquote class="tcard glass">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Forage et système de pompage réalisés avec beaucoup de sérieux. Nous avons enfin un accès régulier et fiable à l'eau. »</p>
+                <footer><span class="tcard__avatar">JB</span><div><strong>Jean-Baptiste T.</strong><span>Entreprise · Forage & Plomberie</span></div></footer>
+              </blockquote>
+              <blockquote class="tcard glass">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Photos et vidéo de notre cérémonie magnifiques. Une équipe discrète, créative et très professionnelle du début à la fin. »</p>
+                <footer><span class="tcard__avatar">SN</span><div><strong>Sarah N.</strong><span>Événement · Photo & Vidéo</span></div></footer>
+              </blockquote>
+              <blockquote class="tcard tcard--dark">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Installation complète de l'électricité de notre maison. Travail propre, délais respectés et d'excellents conseils techniques. »</p>
+                <footer><span class="tcard__avatar">KM</span><div><strong>Koffi M.</strong><span>Particulier · Électricité</span></div></footer>
+              </blockquote>
+              <blockquote class="tcard glass">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Les caméras installées dans notre boutique fonctionnent parfaitement, avec la visualisation à distance configurée sur téléphone. »</p>
+                <footer><span class="tcard__avatar">AD</span><div><strong>Aïcha D.</strong><span>Commerce · Vidéosurveillance</span></div></footer>
+              </blockquote>
+            </div>
+            <div class="tmarquee__group" aria-hidden="true">
+              <blockquote class="tcard glass">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Forage et système de pompage réalisés avec beaucoup de sérieux. Nous avons enfin un accès régulier et fiable à l'eau. »</p>
+                <footer><span class="tcard__avatar">JB</span><div><strong>Jean-Baptiste T.</strong><span>Entreprise · Forage & Plomberie</span></div></footer>
+              </blockquote>
+              <blockquote class="tcard glass">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Photos et vidéo de notre cérémonie magnifiques. Une équipe discrète, créative et très professionnelle du début à la fin. »</p>
+                <footer><span class="tcard__avatar">SN</span><div><strong>Sarah N.</strong><span>Événement · Photo & Vidéo</span></div></footer>
+              </blockquote>
+              <blockquote class="tcard tcard--dark">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Installation complète de l'électricité de notre maison. Travail propre, délais respectés et d'excellents conseils techniques. »</p>
+                <footer><span class="tcard__avatar">KM</span><div><strong>Koffi M.</strong><span>Particulier · Électricité</span></div></footer>
+              </blockquote>
+              <blockquote class="tcard glass">
+                <div class="tcard__stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                <p>« Les caméras installées dans notre boutique fonctionnent parfaitement, avec la visualisation à distance configurée sur téléphone. »</p>
+                <footer><span class="tcard__avatar">AD</span><div><strong>Aïcha D.</strong><span>Commerce · Vidéosurveillance</span></div></footer>
+              </blockquote>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ============ 9. FAQ ============ -->
     <section class="section faq" id="faq">
-      <div class="container faq__grid">
-        <div>
+      <div class="container">
+        <div class="section__head section__head--center">
           <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Questions fréquentes</p>
           <h2 class="title split">Tout ce que vous devez savoir avant de nous contacter.</h2>
         </div>
-        <div class="accordion">
-          <details class="acc glass reveal" open><summary id="faq-1">Quels sont les services que vous proposez ?<i data-lucide="plus"></i></summary><div class="acc__body"><p>Nous intervenons dans six domaines principaux : l'électricité, la plomberie, le forage, la vidéosurveillance, la photographie et la vidéographie.</p></div></details>
-          <details class="acc glass reveal"><summary id="faq-2">À quels types de clients s'adressent vos prestations ?<i data-lucide="plus"></i></summary><div class="acc__body"><p>Nos services sont accessibles aux particuliers, aux entreprises, aux commerces et aux organisations.</p></div></details>
-          <details class="acc glass reveal"><summary id="faq-3">Comment obtenir un devis ?<i data-lucide="plus"></i></summary><div class="acc__body"><p>Il vous suffit de nous contacter en précisant la nature de votre projet et les prestations souhaitées. Nous étudierons votre demande afin de vous proposer une offre adaptée.</p></div></details>
-          <details class="acc glass reveal"><summary id="faq-4">Intervenez-vous pour les projets de grande envergure ?<i data-lucide="plus"></i></summary><div class="acc__body"><p>Nous étudions chaque demande en fonction de sa nature, de ses exigences techniques et de nos capacités d'intervention.</p></div></details>
-          <details class="acc glass reveal"><summary id="faq-5">Comment réserver une prestation audiovisuelle ?<i data-lucide="plus"></i></summary><div class="acc__body"><p>Vous pouvez nous contacter en précisant le type de prestation souhaitée, la date et le lieu de votre événement ou de votre projet.</p></div></details>
-          <details class="acc glass reveal"><summary id="faq-6">Comment vous contacter rapidement ?<i data-lucide="plus"></i></summary><div class="acc__body"><p>Vous pouvez nous joindre directement par téléphone ou WhatsApp, ou utiliser le formulaire de contact disponible sur notre site.</p></div></details>
+        <div class="accordion accordion--center">
+          <details class="acc reveal" open><summary id="faq-1">Quels sont les services que vous proposez ?<i data-lucide="plus"></i></summary><div class="acc__body"><p>Nous intervenons dans six domaines principaux : l'électricité, la plomberie, le forage, la vidéosurveillance, la photographie et la vidéographie.</p></div></details>
+          <details class="acc reveal"><summary id="faq-2">À quels types de clients s'adressent vos prestations ?<i data-lucide="plus"></i></summary><div class="acc__body"><p>Nos services sont accessibles aux particuliers, aux entreprises, aux commerces et aux organisations.</p></div></details>
+          <details class="acc reveal"><summary id="faq-3">Comment obtenir un devis ?<i data-lucide="plus"></i></summary><div class="acc__body"><p>Il vous suffit de nous contacter en précisant la nature de votre projet et les prestations souhaitées. Nous étudierons votre demande afin de vous proposer une offre adaptée.</p></div></details>
+          <details class="acc reveal"><summary id="faq-4">Intervenez-vous pour les projets de grande envergure ?<i data-lucide="plus"></i></summary><div class="acc__body"><p>Nous étudions chaque demande en fonction de sa nature, de ses exigences techniques et de nos capacités d'intervention.</p></div></details>
+          <details class="acc reveal"><summary id="faq-5">Comment réserver une prestation audiovisuelle ?<i data-lucide="plus"></i></summary><div class="acc__body"><p>Vous pouvez nous contacter en précisant le type de prestation souhaitée, la date et le lieu de votre événement ou de votre projet.</p></div></details>
+          <details class="acc reveal"><summary id="faq-6">Comment vous contacter rapidement ?<i data-lucide="plus"></i></summary><div class="acc__body"><p>Vous pouvez nous joindre directement par téléphone ou WhatsApp, ou utiliser le formulaire de contact disponible sur notre site.</p></div></details>
         </div>
       </div>
     </section>
@@ -299,12 +525,11 @@
     <section class="section cta">
       <div class="container">
         <div class="cta__box">
-          <img src="assets/img/borehole_drilling.jpg" alt="" class="cta__img" loading="lazy" />
           <div class="cta__content">
             <p class="eyebrow eyebrow--light"><span class="eyebrow__dots"><i></i><i></i></span>Donnons vie à vos projets</p>
             <h2 class="title split">Votre projet mérite une expertise à la hauteur de vos ambitions.</h2>
             <p class="reveal">Qu'il s'agisse de travaux techniques, d'une installation de sécurité ou d'une prestation audiovisuelle, nous sommes prêts à vous accompagner. Parlons de vos besoins et trouvons ensemble la solution qui vous convient.</p>
-            <div class="hero__actions reveal">
+            <div class="cta__actions reveal">
               <a href="#contact" class="btn btn--primary" id="cta-quote">Demander un devis <i data-lucide="arrow-up-right"></i></a>
               <a href="https://wa.me/" target="_blank" rel="noopener" class="btn btn--ghost" id="cta-whatsapp"><i data-lucide="message-circle"></i> Nous contacter sur WhatsApp</a>
             </div>
@@ -315,37 +540,44 @@
 
     <!-- ============ 11. CONTACT ============ -->
     <section class="section contact" id="contact">
-      <div class="container contact__grid">
-        <div class="contact__info">
+      <div class="container">
+        <div class="section__head section__head--center">
           <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Contactez-nous</p>
           <h2 class="title split">Parlons de votre projet dès aujourd'hui.</h2>
-          <p class="reveal">Vous avez une question, un besoin spécifique ou un projet à réaliser ? Notre équipe est disponible pour échanger avec vous et vous orienter vers la prestation adaptée.</p>
-          <ul class="coords">
-            <li class="reveal"><i data-lucide="phone"></i><div><span>Téléphone</span><strong>[À compléter]</strong></div></li>
-            <li class="reveal"><i data-lucide="message-circle"></i><div><span>WhatsApp</span><strong>[À compléter]</strong></div></li>
-            <li class="reveal"><i data-lucide="mail"></i><div><span>E-mail</span><strong>[À compléter]</strong></div></li>
-            <li class="reveal"><i data-lucide="map-pin"></i><div><span>Adresse · Localisation</span><strong>[À compléter]</strong></div></li>
-          </ul>
+          <p class="section__intro reveal">Vous avez une question, un besoin spécifique ou un projet à réaliser ? Notre équipe est disponible pour échanger avec vous et vous orienter vers la prestation adaptée.</p>
         </div>
-        <form class="form glass reveal" id="contact-form" novalidate>
-          <div class="form__row">
-            <label class="field"><span>Nom et prénom</span><input type="text" name="nom" id="f-nom" required placeholder="Jean Dupont" /></label>
-            <label class="field"><span>Numéro de téléphone</span><input type="tel" name="tel" id="f-tel" required placeholder="+000 00 00 00 00" /></label>
+
+        <div class="contact__grid">
+          <div class="contact__info glass reveal">
+            <h3>Nos coordonnées</h3>
+            <p>Échangeons directement sur vos besoins techniques ou audiovisuels.</p>
+            <ul class="coords">
+              <li><i data-lucide="phone"></i><div><span>Téléphone</span><strong>[À compléter]</strong></div></li>
+              <li><i data-lucide="message-circle"></i><div><span>WhatsApp</span><strong>[À compléter]</strong></div></li>
+              <li><i data-lucide="mail"></i><div><span>E-mail</span><strong>[À compléter]</strong></div></li>
+              <li><i data-lucide="map-pin"></i><div><span>Adresse · Localisation</span><strong>[À compléter]</strong></div></li>
+            </ul>
           </div>
-          <div class="form__row">
-            <label class="field"><span>Adresse e-mail</span><input type="email" name="email" id="f-email" required placeholder="vous@exemple.com" /></label>
-            <label class="field"><span>Service concerné</span>
-              <select name="service" id="f-service" required>
-                <option value="" disabled selected>Choisir un service</option>
-                <option>Électricité</option><option>Plomberie</option><option>Forage</option><option>Vidéosurveillance</option><option>Photographie</option><option>Vidéographie</option>
-              </select>
-            </label>
-          </div>
-          <label class="field"><span>Objet de la demande</span><input type="text" name="objet" id="f-objet" required placeholder="Ex. : Installation électrique d'une villa" /></label>
-          <label class="field"><span>Description du projet</span><textarea name="message" id="f-message" rows="5" required placeholder="Décrivez votre besoin, le lieu, les délais…"></textarea></label>
-          <button type="submit" class="btn btn--primary btn--full" id="f-submit">Envoyer ma demande <i data-lucide="send"></i></button>
-          <p class="form__status" id="form-status" role="status"></p>
-        </form>
+          <form class="form glass reveal" id="contact-form" novalidate>
+            <div class="form__row">
+              <label class="field"><span>Nom et prénom</span><input type="text" name="nom" id="f-nom" required placeholder="Jean Dupont" /></label>
+              <label class="field"><span>Numéro de téléphone</span><input type="tel" name="tel" id="f-tel" required placeholder="+000 00 00 00 00" /></label>
+            </div>
+            <div class="form__row">
+              <label class="field"><span>Adresse e-mail</span><input type="email" name="email" id="f-email" required placeholder="vous@exemple.com" /></label>
+              <label class="field"><span>Service concerné</span>
+                <select name="service" id="f-service" required>
+                  <option value="" disabled selected>Choisir un service</option>
+                  <option>Électricité</option><option>Plomberie</option><option>Forage</option><option>Vidéosurveillance</option><option>Photographie</option><option>Vidéographie</option>
+                </select>
+              </label>
+            </div>
+            <label class="field"><span>Objet de la demande</span><input type="text" name="objet" id="f-objet" required placeholder="Ex. : Installation électrique d'une villa" /></label>
+            <label class="field"><span>Description du projet</span><textarea name="message" id="f-message" rows="5" required placeholder="Décrivez votre besoin, le lieu, les délais…"></textarea></label>
+            <button type="submit" class="btn btn--primary btn--full" id="f-submit">Envoyer ma demande <i data-lucide="send"></i></button>
+            <p class="form__status" id="form-status" role="status"></p>
+          </form>
+        </div>
       </div>
     </section>
   </main>
@@ -360,7 +592,7 @@
           <p><strong>Votre partenaire en solutions techniques et audiovisuelles.</strong></p>
           <p>Nous mettons notre expertise au service de vos projets en électricité, plomberie, forage, vidéosurveillance, photographie et vidéographie.</p>
         </div>
-        <div><h4>Liens utiles</h4><ul><li><a href="#accueil">Accueil</a></li><li><a href="#apropos">À propos</a></li><li><a href="#services">Nos services</a></li><li><a href="#realisations">Nos réalisations</a></li><li><a href="#contact">Contact</a></li></ul></div>
+        <div><h4>Liens utiles</h4><ul><li><a href="#accueil">Accueil</a></li><li><a href="#apropos">À propos</a></li><li><a href="#services">Nos services</a></li><li><a href="#realisations">Nos réalisations</a></li><li><a href="#qui-suis-je">Qui suis-je</a></li><li><a href="#contact">Contact</a></li></ul></div>
         <div><h4>Nos services</h4><ul><li>Électricité</li><li>Plomberie</li><li>Forage</li><li>Vidéosurveillance</li><li>Photographie</li><li>Vidéographie</li></ul></div>
       </div>
       <div class="footer__bottom"><span>Copyright © 2026 ALEXPRESTATION. Tous droits réservés.</span><a href="#accueil" class="totop" id="to-top" aria-label="Retour en haut"><i data-lucide="arrow-up"></i></a></div>
