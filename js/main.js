@@ -73,15 +73,10 @@ burger.addEventListener('click', () => { burger.classList.toggle('is-open'); nav
 nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { burger.classList.remove('is-open'); nav.classList.remove('is-open'); }));
 let lastY = 0;
 function onScroll(y) {
-  header.classList.toggle('is-hidden', y > lastY && y > 300 && !nav.classList.contains('is-open'));
+  header.classList.toggle('is-scrolled', y > 20);
+  header.classList.toggle('is-hidden', y > lastY && y > 320 && !nav.classList.contains('is-open'));
   lastY = y;
 }
-
-/* ---------- Cursor glow ---------- */
-const glow = $('.cursor-glow');
-window.addEventListener('pointermove', e => {
-  if (hasGSAP) gsap.to(glow, { x: e.clientX, y: e.clientY, duration: 1.2, ease: 'power3.out' });
-});
 
 /* ---------- Form ---------- */
 $('#contact-form').addEventListener('submit', e => {
@@ -102,7 +97,6 @@ $('#contact-form').addEventListener('submit', e => {
 if (hasGSAP && !reduce) {
   gsap.registerPlugin(ScrollTrigger);
 
-  // Smooth scroll
   if (window.Lenis) {
     const lenis = new Lenis({ lerp: .09 });
     lenis.on('scroll', ({ scroll }) => { ScrollTrigger.update(); onScroll(scroll); });
@@ -110,30 +104,28 @@ if (hasGSAP && !reduce) {
     gsap.ticker.lagSmoothing(0);
     document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
       const t = document.querySelector(a.getAttribute('href'));
-      if (t) { e.preventDefault(); lenis.scrollTo(t, { offset: -20, duration: 1.4 }); }
+      if (t) { e.preventDefault(); lenis.scrollTo(t, { offset: -70, duration: 1.4 }); }
     }));
   } else window.addEventListener('scroll', () => onScroll(scrollY));
 
-  // Title split animations
   document.fonts.ready.then(() => {
     document.querySelectorAll('.split').forEach(el => {
       const st = new SplitType(el, { types: 'lines, words' });
       const isHero = el.classList.contains('hero__title');
       gsap.from(st.words, {
-        yPercent: 110, opacity: 0, rotate: 4, duration: 1.1, ease: 'expo.out', stagger: .035,
-        delay: isHero ? .25 : 0,
-        scrollTrigger: isHero ? null : { trigger: el, start: 'top 85%' },
+        yPercent: 110, opacity: 0, rotate: 4, duration: 1.05, ease: 'expo.out', stagger: .03,
+        delay: isHero ? .2 : 0,
+        scrollTrigger: isHero ? null : { trigger: el, start: 'top 86%' },
       });
     });
     ScrollTrigger.refresh();
   });
 
-  // Hero intro
-  gsap.from('.hero__eyebrow', { opacity: 0, x: -20, duration: 1, ease: 'expo.out' });
-  gsap.from('.hero .reveal', { opacity: 0, y: 30, duration: 1.2, ease: 'expo.out', stagger: .12, delay: .8 });
-  gsap.from('.header__inner', { y: -30, opacity: 0, duration: 1, ease: 'expo.out', delay: .1 });
-  gsap.from('.hero__bg img', { scale: 1.15, duration: 2.4, ease: 'expo.out' });
-  gsap.to('.hero__bg img', { yPercent: 12, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+  // Hero intro + collage
+  gsap.from('.hero__eyebrow', { opacity: 0, x: -16, duration: .9, ease: 'expo.out' });
+  gsap.from('.hero .reveal', { opacity: 0, y: 24, duration: 1.1, ease: 'expo.out', stagger: .12, delay: .55 });
+  gsap.from('.hc', { opacity: 0, y: 36, scale: .92, duration: 1.1, ease: 'expo.out', stagger: .1, delay: .25 });
+  gsap.from('.badge-rotate, .sparkle', { opacity: 0, scale: .6, duration: .9, ease: 'back.out(1.6)', stagger: .08, delay: .65 });
 
   // Generic reveals (outside hero)
   gsap.utils.toArray('.reveal').filter(el => !el.closest('.hero')).forEach(el => {

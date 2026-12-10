@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ALEXPRESTATION — Solutions techniques & audiovisuelles</title>
   <meta name="description" content="ALEXPRESTATION : électricité, plomberie, forage, vidéosurveillance, photographie et vidéographie. Des solutions fiables pour particuliers, entreprises et organisations." />
-  <meta name="theme-color" content="#0a0a0a" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff6a0a'/%3E%3Cpath d='M18 4L8 18h7l-1 10 10-14h-7l1-10z' fill='%23fff'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet" />
@@ -14,11 +15,26 @@
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
-  <div class="cursor-glow" aria-hidden="true"></div>
+  
+  <!-- ============ TOPBAR + HEADER ============ -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__info">
+        <span><i data-lucide="phone"></i>[Téléphone à compléter]</span>
+        <span><i data-lucide="mail"></i>[E-mail à compléter]</span>
+        <span class="hide-sm"><i data-lucide="map-pin"></i>[Adresse à compléter]</span>
+      </div>
+      <div class="topbar__social">
+        <a href="#contact" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a>
+        <a href="#contact" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="#contact" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
+        <a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+      </div>
+    </div>
+  </div>
 
-  <!-- ============ HEADER ============ -->
   <header class="header" id="header">
-    <div class="header__inner glass">
+    <div class="container header__inner">
       <a href="#accueil" class="logo" id="logo-link">
         <span class="logo__mark"><i data-lucide="zap"></i></span>
         <span class="logo__text">ALEX<span>PRESTATION</span></span>
@@ -31,7 +47,7 @@
         <a href="#faq" class="nav__link">FAQ</a>
         <a href="#contact" class="nav__link">Contact</a>
       </nav>
-      <a href="#contact" class="btn btn--primary btn--sm header__cta" id="header-cta">Demander un devis <i data-lucide="arrow-up-right"></i></a>
+      <a href="#contact" class="btn btn--dark btn--sm header__cta" id="header-cta">Demander un devis</a>
       <button class="burger" id="burger" aria-label="Ouvrir le menu"><span></span><span></span></button>
     </div>
   </header>
@@ -39,37 +55,46 @@
   <main>
     <!-- ============ 1. HERO ============ -->
     <section class="hero" id="accueil">
-      <div class="hero__bg">
-        <img src="assets/img/hero_electric.jpg" alt="Technicien ALEXPRESTATION intervenant sur un tableau électrique" />
-      </div>
-      <div class="hero__orb hero__orb--1" aria-hidden="true"></div>
-      <div class="hero__orb hero__orb--2" aria-hidden="true"></div>
-
-      <div class="container hero__content">
-        <p class="eyebrow hero__eyebrow"><span class="eyebrow__line"></span>Votre partenaire en solutions techniques et audiovisuelles</p>
-        <h1 class="hero__title split">Des solutions fiables pour vos installations, votre sécurité et vos <em>projets audiovisuels.</em></h1>
-        <div class="hero__bottom">
+      <span class="dots dots--a" aria-hidden="true"></span>
+      <span class="dots dots--b" aria-hidden="true"></span>
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow hero__eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Votre partenaire en solutions techniques et audiovisuelles</p>
+          <h1 class="hero__title split">Des solutions fiables pour vos installations, votre sécurité et vos <em>projets audiovisuels.</em></h1>
           <p class="hero__text reveal">Nous mettons notre expertise à votre service dans les domaines de l'électricité, de la plomberie, du forage, de la vidéosurveillance et de la production audiovisuelle. Nous vous accompagnons avec des solutions adaptées à vos besoins, que vous soyez un particulier, une entreprise ou une organisation.</p>
           <div class="hero__actions reveal">
-            <a href="#services" class="btn btn--primary" id="hero-services-btn">Découvrir nos services <i data-lucide="arrow-down-right"></i></a>
-            <a href="#contact" class="btn btn--ghost" id="hero-quote-btn">Demander un devis</a>
+            <a href="#services" class="btn btn--dark" id="hero-services-btn">Découvrir nos services <i data-lucide="arrow-right"></i></a>
+            <a href="#contact" class="link-underline" id="hero-quote-btn">Demander un devis</a>
           </div>
         </div>
-      </div>
 
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee__track">
-          <span><i data-lucide="zap"></i>Électricité</span><span><i data-lucide="droplets"></i>Plomberie</span><span><i data-lucide="drill"></i>Forage</span><span><i data-lucide="cctv"></i>Vidéosurveillance</span><span><i data-lucide="camera"></i>Photographie</span><span><i data-lucide="clapperboard"></i>Vidéographie</span>
-          <span><i data-lucide="zap"></i>Électricité</span><span><i data-lucide="droplets"></i>Plomberie</span><span><i data-lucide="drill"></i>Forage</span><span><i data-lucide="cctv"></i>Vidéosurveillance</span><span><i data-lucide="camera"></i>Photographie</span><span><i data-lucide="clapperboard"></i>Vidéographie</span>
+        <div class="hero__collage" aria-label="Aperçu de nos prestations">
+          <figure class="hc hc--1"><img src="assets/img/borehole_drilling.jpg" alt="Forage d'eau" /></figure>
+          <figure class="hc hc--2"><img src="assets/img/hero_electric.jpg" alt="Installation électrique" /></figure>
+          <figure class="hc hc--3"><img src="assets/img/photo_studio.jpg" alt="Séance photo" /></figure>
+          <figure class="hc hc--4"><img src="assets/img/cctv_camera.jpg" alt="Vidéosurveillance" /></figure>
+          <a href="#contact" class="badge-rotate" aria-label="Demander un devis gratuit">
+            <svg viewBox="0 0 100 100"><defs><path id="circ" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs><text><textPath href="#circ">DEVIS GRATUIT • DEVIS GRATUIT • DEVIS GRATUIT • </textPath></text></svg>
+            <span><i data-lucide="arrow-up-right"></i></span>
+          </a>
+          <svg class="sparkle sparkle--1" viewBox="0 0 24 24"><path d="M12 0c.6 6.5 5.5 11.4 12 12-6.5.6-11.4 5.5-12 12-.6-6.5-5.5-11.4-12-12C6.5 11.4 11.4 6.5 12 0z"/></svg>
+          <svg class="sparkle sparkle--2" viewBox="0 0 24 24"><path d="M12 0c.6 6.5 5.5 11.4 12 12-6.5.6-11.4 5.5-12 12-.6-6.5-5.5-11.4-12-12C6.5 11.4 11.4 6.5 12 0z"/></svg>
         </div>
       </div>
     </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Électricité</span><b>✳</b><span>Plomberie</span><b>✳</b><span>Forage</span><b>✳</b><span>Vidéosurveillance</span><b>✳</b><span>Photographie</span><b>✳</b><span>Vidéographie</span><b>✳</b>
+        <span>Électricité</span><b>✳</b><span>Plomberie</span><b>✳</b><span>Forage</span><b>✳</b><span>Vidéosurveillance</span><b>✳</b><span>Photographie</span><b>✳</b><span>Vidéographie</span><b>✳</b>
+      </div>
+    </div>
 
     <!-- ============ 2. À PROPOS ============ -->
     <section class="section about" id="apropos">
       <div class="container about__grid">
         <div class="about__left">
-          <p class="eyebrow"><span class="eyebrow__line"></span>Qui sommes-nous ?</p>
+          <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Qui sommes-nous ?</p>
           <h2 class="title split">Un savoir-faire polyvalent au service de vos projets.</h2>
           <div class="about__visual reveal">
             <img src="assets/img/plumbing_work.jpg" alt="Intervention de plomberie" loading="lazy" />
@@ -92,13 +117,22 @@
           </ul>
         </div>
       </div>
+      <div class="container stats-bar reveal">
+        <div class="stat-item"><strong>06</strong><span>Domaines d'expertise</span></div>
+        <span class="eyebrow__dots" aria-hidden="true"><i></i><i></i></span>
+        <div class="stat-item"><strong>04</strong><span>Profils de clients accompagnés</span></div>
+        <span class="eyebrow__dots" aria-hidden="true"><i></i><i></i></span>
+        <div class="stat-item"><strong>04</strong><span>Étapes d'accompagnement</span></div>
+        <span class="eyebrow__dots" aria-hidden="true"><i></i><i></i></span>
+        <div class="stat-item"><strong>100%</strong><span>Solutions sur mesure</span></div>
+      </div>
     </section>
 
     <!-- ============ 3. SERVICES ============ -->
-    <section class="section services" id="services">
+    <section class="section services dark" id="services">
       <div class="container">
         <div class="section__head">
-          <p class="eyebrow"><span class="eyebrow__line"></span>Nos domaines d'expertise</p>
+          <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Nos domaines d'expertise</p>
           <h2 class="title split">Des compétences diversifiées pour répondre à tous vos besoins.</h2>
           <p class="section__intro reveal">Découvrez nos différents domaines d'intervention. De la réalisation de vos installations techniques à la production de vos contenus audiovisuels, nous mettons nos compétences à votre disposition.</p>
         </div>
@@ -131,7 +165,7 @@
       <div class="container">
         <div class="why__grid">
           <div class="why__head">
-            <p class="eyebrow"><span class="eyebrow__line"></span>Notre différence</p>
+            <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Notre différence</p>
             <h2 class="title split">Bien plus qu'un prestataire, un partenaire engagé dans la réussite de vos projets.</h2>
             <p class="section__intro reveal">Nous savons que chaque projet représente un investissement et des attentes particulières. C'est pourquoi nous accordons une importance essentielle à la qualité de nos prestations et à la satisfaction de nos clients.</p>
           </div>
@@ -150,7 +184,7 @@
       <div class="container">
         <div class="section__head section__head--row">
           <div>
-            <p class="eyebrow"><span class="eyebrow__line"></span>Notre portfolio</p>
+            <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Notre portfolio</p>
             <h2 class="title split">Nos réalisations parlent de notre savoir-faire.</h2>
           </div>
           <p class="section__intro reveal">Chaque projet est une occasion de démontrer notre engagement et nos compétences. Découvrez quelques-unes de nos réalisations dans nos différents domaines d'intervention.</p>
@@ -170,7 +204,7 @@
           <figure class="pitem pitem--wide" data-cat="elec"><img src="assets/img/hero_electric.jpg" alt="Installation de tableau électrique" loading="lazy" /><figcaption class="glass"><span>Électricité</span><strong>Rénovation de tableau électrique</strong></figcaption></figure>
           <figure class="pitem" data-cat="surv"><img src="assets/img/cctv_camera.jpg" alt="Caméra de vidéosurveillance installée" loading="lazy" /><figcaption class="glass"><span>Vidéosurveillance</span><strong>Sécurisation d'un commerce</strong></figcaption></figure>
           <figure class="pitem" data-cat="forage"><img src="assets/img/borehole_drilling.jpg" alt="Forage d'eau" loading="lazy" /><figcaption class="glass"><span>Forage</span><strong>Forage et pompage d'eau</strong></figcaption></figure>
-          <figure class="pitem" data-cat="plomb"><img src="assets/img/plumbing_work.jpg" alt="Installation de plomberie" loading="lazy" /><figcaption class="glass"><span>Plomberie</span><strong>Pose d'équipements sanitaires</strong></figcaption></figure>
+          <figure class="pitem pitem--wide" data-cat="plomb"><img src="assets/img/plumbing_work.jpg" alt="Installation de plomberie" loading="lazy" /><figcaption class="glass"><span>Plomberie</span><strong>Pose d'équipements sanitaires</strong></figcaption></figure>
           <figure class="pitem" data-cat="photo"><img src="assets/img/photo_studio.jpg" alt="Séance photo en studio" loading="lazy" /><figcaption class="glass"><span>Photographie</span><strong>Portraits professionnels</strong></figcaption></figure>
           <figure class="pitem pitem--wide" data-cat="video"><img src="assets/img/videographer_event.jpg" alt="Captation vidéo d'un événement" loading="lazy" /><figcaption class="glass"><span>Vidéographie</span><strong>Couverture vidéo d'une soirée de gala</strong></figcaption></figure>
         </div>
@@ -180,10 +214,10 @@
     </section>
 
     <!-- ============ 6. MÉTHODE ============ -->
-    <section class="section process" id="methode">
+    <section class="section process soft" id="methode">
       <div class="container">
         <div class="section__head section__head--center">
-          <p class="eyebrow"><span class="eyebrow__line"></span>Comment nous travaillons<span class="eyebrow__line"></span></p>
+          <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Comment nous travaillons</p>
           <h2 class="title split">Un accompagnement simple, de la prise de contact à la réalisation.</h2>
           <p class="section__intro reveal">Nous mettons en place une démarche claire pour comprendre vos besoins et vous accompagner efficacement dans la concrétisation de votre projet.</p>
         </div>
@@ -201,7 +235,7 @@
     <section class="section clients" id="clients">
       <div class="container">
         <div class="section__head">
-          <p class="eyebrow"><span class="eyebrow__line"></span>À qui s'adressent nos services ?</p>
+          <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>À qui s'adressent nos services ?</p>
           <h2 class="title split">Des solutions pensées pour les particuliers comme pour les professionnels.</h2>
           <p class="section__intro reveal">Parce que chaque client a des besoins spécifiques, nous adaptons nos prestations aux différents profils et secteurs d'activité.</p>
         </div>
@@ -215,10 +249,10 @@
     </section>
 
     <!-- ============ 8. TÉMOIGNAGES ============ -->
-    <section class="section testimonials" id="temoignages">
+    <section class="section testimonials soft" id="temoignages">
       <div class="container">
         <div class="section__head section__head--center">
-          <p class="eyebrow"><span class="eyebrow__line"></span>Ils nous font confiance<span class="eyebrow__line"></span></p>
+          <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Ils nous font confiance</p>
           <h2 class="title split">La satisfaction de nos clients, notre plus belle réussite.</h2>
           <p class="section__intro reveal">La confiance se construit à travers la qualité du travail et l'attention portée à chaque projet. Découvrez les expériences de ceux qui nous ont déjà fait confiance.</p>
         </div>
@@ -247,7 +281,7 @@
     <section class="section faq" id="faq">
       <div class="container faq__grid">
         <div>
-          <p class="eyebrow"><span class="eyebrow__line"></span>Questions fréquentes</p>
+          <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Questions fréquentes</p>
           <h2 class="title split">Tout ce que vous devez savoir avant de nous contacter.</h2>
         </div>
         <div class="accordion">
@@ -267,7 +301,7 @@
         <div class="cta__box">
           <img src="assets/img/borehole_drilling.jpg" alt="" class="cta__img" loading="lazy" />
           <div class="cta__content">
-            <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span>Donnons vie à vos projets</p>
+            <p class="eyebrow eyebrow--light"><span class="eyebrow__dots"><i></i><i></i></span>Donnons vie à vos projets</p>
             <h2 class="title split">Votre projet mérite une expertise à la hauteur de vos ambitions.</h2>
             <p class="reveal">Qu'il s'agisse de travaux techniques, d'une installation de sécurité ou d'une prestation audiovisuelle, nous sommes prêts à vous accompagner. Parlons de vos besoins et trouvons ensemble la solution qui vous convient.</p>
             <div class="hero__actions reveal">
@@ -283,7 +317,7 @@
     <section class="section contact" id="contact">
       <div class="container contact__grid">
         <div class="contact__info">
-          <p class="eyebrow"><span class="eyebrow__line"></span>Contactez-nous</p>
+          <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Contactez-nous</p>
           <h2 class="title split">Parlons de votre projet dès aujourd'hui.</h2>
           <p class="reveal">Vous avez une question, un besoin spécifique ou un projet à réaliser ? Notre équipe est disponible pour échanger avec vous et vous orienter vers la prestation adaptée.</p>
           <ul class="coords">
