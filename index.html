@@ -302,28 +302,44 @@
     <section class="section portfolio soft" id="realisations">
       <div class="container">
         <div class="section__head section__head--center">
-          <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Notre portfolio</p>
+          <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Nos réalisations</p>
           <h2 class="title split">Nos réalisations parlent de notre savoir-faire.</h2>
           <p class="section__intro reveal">Chaque projet est une occasion de démontrer notre engagement et nos compétences. Découvrez quelques-unes de nos réalisations dans nos différents domaines d'intervention.</p>
         </div>
 
-        <div class="filters filters--center reveal" role="tablist">
+        <div class="filters filters--center reveal" role="tablist" aria-label="Catégories de réalisations">
           <button class="filter is-active" data-filter="all" id="filter-all">Toutes les réalisations</button>
-          <button class="filter" data-filter="elec" id="filter-elec">Électricité</button>
-          <button class="filter" data-filter="plomb" id="filter-plomb">Plomberie</button>
-          <button class="filter" data-filter="forage" id="filter-forage">Forage</button>
+          <button class="filter" data-filter="tech" id="filter-tech">Installations &amp; Forage</button>
           <button class="filter" data-filter="surv" id="filter-surv">Vidéosurveillance</button>
           <button class="filter" data-filter="photo" id="filter-photo">Photographie</button>
           <button class="filter" data-filter="video" id="filter-video">Vidéographie</button>
         </div>
 
-        <div class="pgrid">
-          <figure class="pitem pitem--wide" data-cat="elec"><img src="assets/img/hero_electric.jpg" alt="Installation de tableau électrique" loading="lazy" /><figcaption class="glass"><span>Électricité</span><strong>Rénovation de tableau électrique</strong></figcaption></figure>
-          <figure class="pitem" data-cat="surv"><img src="assets/img/cctv_camera.jpg" alt="Caméra de vidéosurveillance installée" loading="lazy" /><figcaption class="glass"><span>Vidéosurveillance</span><strong>Sécurisation d'un commerce</strong></figcaption></figure>
-          <figure class="pitem" data-cat="forage"><img src="assets/img/borehole_drilling.jpg" alt="Forage d'eau" loading="lazy" /><figcaption class="glass"><span>Forage</span><strong>Forage et pompage d'eau</strong></figcaption></figure>
-          <figure class="pitem pitem--wide" data-cat="plomb"><img src="assets/img/plumbing_work.jpg" alt="Installation de plomberie" loading="lazy" /><figcaption class="glass"><span>Plomberie</span><strong>Pose d'équipements sanitaires</strong></figcaption></figure>
-          <figure class="pitem" data-cat="photo"><img src="assets/img/photo_studio.jpg" alt="Séance photo en studio" loading="lazy" /><figcaption class="glass"><span>Photographie</span><strong>Portraits professionnels</strong></figcaption></figure>
-          <figure class="pitem pitem--wide" data-cat="video"><img src="assets/img/videographer_event.jpg" alt="Captation vidéo d'un événement" loading="lazy" /><figcaption class="glass"><span>Vidéographie</span><strong>Couverture vidéo d'une soirée de gala</strong></figcaption></figure>
+        <div class="pgallery" id="pgallery">
+          <div class="pg-item pg-c5" data-cat="photo" tabindex="0" role="button" aria-label="Agrandir la réalisation">
+            <div class="pg-frame"><img src="assets/img/real_event_photo.jpg" alt="Réalisation photographie événementielle" loading="lazy" /><span class="pg-zoom" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+          </div>
+          <div class="pg-item pg-c4" data-cat="tech" tabindex="0" role="button" aria-label="Agrandir la réalisation">
+            <div class="pg-frame"><img src="assets/img/hero_electric.jpg" alt="Réalisation installation électrique" loading="lazy" /><span class="pg-zoom" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+          </div>
+          <div class="pg-item pg-c3" data-cat="surv" tabindex="0" role="button" aria-label="Agrandir la réalisation">
+            <div class="pg-frame"><img src="assets/img/cctv_camera.jpg" alt="Réalisation vidéosurveillance" loading="lazy" /><span class="pg-zoom" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+          </div>
+          <div class="pg-item pg-c7 pg-tall" data-cat="video" tabindex="0" role="button" aria-label="Agrandir la réalisation">
+            <div class="pg-frame"><img src="assets/img/real_video_prod.jpg" alt="Réalisation production vidéo" loading="lazy" /><span class="pg-zoom" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+          </div>
+          <div class="pg-item pg-c5 pg-tall" data-cat="tech" tabindex="0" role="button" aria-label="Agrandir la réalisation">
+            <div class="pg-frame"><img src="assets/img/borehole_drilling.jpg" alt="Réalisation travaux de forage" loading="lazy" /><span class="pg-zoom" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+          </div>
+          <div class="pg-item pg-c4" data-cat="tech" tabindex="0" role="button" aria-label="Agrandir la réalisation">
+            <div class="pg-frame"><img src="assets/img/plumbing_work.jpg" alt="Réalisation plomberie sanitaire" loading="lazy" /><span class="pg-zoom" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+          </div>
+          <div class="pg-item pg-c4" data-cat="photo" tabindex="0" role="button" aria-label="Agrandir la réalisation">
+            <div class="pg-frame"><img src="assets/img/photo_studio.jpg" alt="Réalisation séance photo studio" loading="lazy" /><span class="pg-zoom" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+          </div>
+          <div class="pg-item pg-c4" data-cat="video" tabindex="0" role="button" aria-label="Agrandir la réalisation">
+            <div class="pg-frame"><img src="assets/img/videographer_event.jpg" alt="Réalisation captation vidéo événement" loading="lazy" /><span class="pg-zoom" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+          </div>
         </div>
 
         <div class="center reveal"><a href="#contact" class="btn btn--dark" id="portfolio-cta">Vous avez un projet similaire ? Contactez-nous. <i data-lucide="arrow-right"></i></a></div>
@@ -348,7 +364,7 @@
       </div>
     </section>
 
-    <!-- ============ 7. CLIENTS ============ -->
+    <!-- ============ 7. CLIENTS (ASYMMETRIC BENTO) ============ -->
     <section class="section clients soft" id="clients">
       <div class="container">
         <div class="section__head section__head--center">
@@ -356,11 +372,59 @@
           <h2 class="title split">Des solutions pensées pour les particuliers comme pour les professionnels.</h2>
           <p class="section__intro reveal">Parce que chaque client a des besoins spécifiques, nous adaptons nos prestations aux différents profils et secteurs d'activité.</p>
         </div>
-        <div class="clients__list">
-          <article class="crow reveal"><span class="crow__n">01</span><h3>Particuliers</h3><p>Pour vos travaux d'installation, vos besoins en plomberie, forage, sécurité et couverture de vos événements privés.</p><i data-lucide="home"></i></article>
-          <article class="crow reveal"><span class="crow__n">02</span><h3>Entreprises et commerces</h3><p>Pour vos installations techniques, la sécurisation de vos locaux et la création de contenus audiovisuels professionnels.</p><i data-lucide="store"></i></article>
-          <article class="crow reveal"><span class="crow__n">03</span><h3>Institutions et organisations</h3><p>Pour vos projets techniques, vos besoins en équipements et vos différentes productions audiovisuelles.</p><i data-lucide="landmark"></i></article>
-          <article class="crow reveal"><span class="crow__n">04</span><h3>Organisateurs d'événements</h3><p>Pour la couverture photographique et vidéo de vos cérémonies, rencontres et événements professionnels.</p><i data-lucide="party-popper"></i></article>
+
+        <div class="cbento">
+          <article class="cbento__card cbento__card--wide reveal">
+            <div class="cbento__top">
+              <span class="cbento__icon"><i data-lucide="home"></i></span>
+              <span class="cbento__num">01</span>
+            </div>
+            <h3>Particuliers</h3>
+            <p>Pour vos travaux d'installation, vos besoins en plomberie, forage, sécurité et couverture de vos événements privés.</p>
+            <div class="cbento__foot">
+              <div class="cbento__tags"><span>Électricité</span><span>Plomberie</span><span>Forage</span><span>Sécurité</span><span>Événements privés</span></div>
+              <a href="#contact" class="cbento__go" aria-label="Demander un devis Particuliers"><i data-lucide="arrow-up-right"></i></a>
+            </div>
+          </article>
+
+          <article class="cbento__card cbento__card--dark reveal">
+            <div class="cbento__top">
+              <span class="cbento__icon"><i data-lucide="store"></i></span>
+              <span class="cbento__num">02</span>
+            </div>
+            <h3>Entreprises et commerces</h3>
+            <p>Pour vos installations techniques, la sécurisation de vos locaux et la création de contenus audiovisuels professionnels.</p>
+            <div class="cbento__foot">
+              <div class="cbento__tags"><span>Installations</span><span>Vidéosurveillance</span><span>Audiovisuel pro</span></div>
+              <a href="#contact" class="cbento__go" aria-label="Demander un devis Entreprises et commerces"><i data-lucide="arrow-up-right"></i></a>
+            </div>
+          </article>
+
+          <article class="cbento__card cbento__card--orange reveal">
+            <div class="cbento__top">
+              <span class="cbento__icon"><i data-lucide="landmark"></i></span>
+              <span class="cbento__num">03</span>
+            </div>
+            <h3>Institutions et organisations</h3>
+            <p>Pour vos projets techniques, vos besoins en équipements et vos différentes productions audiovisuelles.</p>
+            <div class="cbento__foot">
+              <div class="cbento__tags"><span>Projets techniques</span><span>Équipements</span><span>Productions</span></div>
+              <a href="#contact" class="cbento__go" aria-label="Demander un devis Institutions et organisations"><i data-lucide="arrow-up-right"></i></a>
+            </div>
+          </article>
+
+          <article class="cbento__card cbento__card--wide reveal">
+            <div class="cbento__top">
+              <span class="cbento__icon"><i data-lucide="party-popper"></i></span>
+              <span class="cbento__num">04</span>
+            </div>
+            <h3>Organisateurs d'événements</h3>
+            <p>Pour la couverture photographique et vidéo de vos cérémonies, rencontres et événements professionnels.</p>
+            <div class="cbento__foot">
+              <div class="cbento__tags"><span>Cérémonies</span><span>Photographie</span><span>Vidéographie</span><span>Reportages</span></div>
+              <a href="#contact" class="cbento__go" aria-label="Demander un devis Organisateurs d'événements"><i data-lucide="arrow-up-right"></i></a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -369,7 +433,7 @@
     <section class="section founder" id="qui-suis-je" aria-labelledby="qui-suis-je-title">
       <div class="container founder__bento">
         <figure class="founder__portrait reveal">
-          <img src="assets/img/founder_alex.jpg" alt="Alex, fondateur d'ALEXPRESTATION, à son bureau" loading="lazy" />
+          <img src="assets/img/alex_main.jpg" alt="Alex, fondateur d'ALEXPRESTATION" loading="lazy" />
           <figcaption class="founder__caption">Alex · ALEXPRESTATION</figcaption>
         </figure>
 
@@ -402,7 +466,7 @@
           <span class="founder__promo-title">Un projet à lancer&nbsp;?</span>
           <span class="founder__promo-sub">Écrivez-moi, on cale votre projet ensemble.</span>
           <span class="founder__promo-arrow"><i data-lucide="arrow-up-right"></i></span>
-          <img src="assets/img/founder_alex_cutout.webp" alt="Alex, fondateur d'ALEXPRESTATION" loading="lazy" class="founder__promo-img" />
+          <img src="assets/img/alex_cutout.webp" alt="Alex, fondateur d'ALEXPRESTATION" loading="lazy" class="founder__promo-img" />
         </a>
       </div>
     </section>
@@ -617,6 +681,14 @@
   </footer>
 
   <a href="https://wa.me/" target="_blank" rel="noopener" class="wa-float" id="wa-float" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+
+  <!-- Lightbox Galerie -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Aperçu de la réalisation">
+    <button class="lightbox__close" id="lb-close" aria-label="Fermer"><i data-lucide="x"></i></button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lb-prev" aria-label="Image précédente"><i data-lucide="chevron-left"></i></button>
+    <img class="lightbox__img" id="lb-img" src="" alt="" />
+    <button class="lightbox__nav lightbox__nav--next" id="lb-next" aria-label="Image suivante"><i data-lucide="chevron-right"></i></button>
+  </div>
 
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>

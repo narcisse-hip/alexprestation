@@ -1,4 +1,4 @@
-/* ALEXPRESTATION — interactions v3 (Lucide, Lenis, GSAP ScrollTrigger, SplitType) */
+/* ALEXPRESTATION — interactions v3.2 (Lucide, Lenis, GSAP ScrollTrigger, SplitType) */
 const hasGSAP = typeof gsap !== 'undefined';
 const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $ = (s, c = document) => c.querySelector(s);
@@ -23,16 +23,66 @@ document.querySelectorAll('.scard__cta').forEach(link => link.addEventListener('
   if (select && link.dataset.service) select.value = link.dataset.service;
 }));
 
-/* ---------- Portfolio filters ---------- */
+/* ---------- Réalisations filters + Lightbox ---------- */
+const pgallery = $('#pgallery');
 document.querySelectorAll('.filter').forEach(btn => btn.addEventListener('click', () => {
   document.querySelectorAll('.filter').forEach(b => b.classList.remove('is-active'));
   btn.classList.add('is-active');
   const f = btn.dataset.filter;
-  document.querySelectorAll('.pitem').forEach(it => it.classList.toggle('is-hidden', f !== 'all' && it.dataset.cat !== f));
+  let visibleCount = 0;
+  document.querySelectorAll('.pg-item').forEach(it => {
+    const show = f === 'all' || it.dataset.cat === f;
+    it.classList.toggle('is-hidden', !show);
+    if (show) visibleCount++;
+  });
+  if (pgallery) {
+    pgallery.classList.toggle('is-filtered', f !== 'all');
+    pgallery.dataset.count = String(visibleCount);
+  }
   if (hasGSAP && !reduce) {
-    gsap.fromTo('.pitem:not(.is-hidden)', { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: .65, stagger: .06, ease: 'expo.out', onComplete: () => ScrollTrigger.refresh() });
+    gsap.fromTo('.pg-item:not(.is-hidden)', { opacity: 0, y: 24, scale: .97 }, { opacity: 1, y: 0, scale: 1, duration: .6, stagger: .06, ease: 'expo.out', onComplete: () => ScrollTrigger.refresh() });
   }
 }));
+
+const lb = $('#lightbox'), lbImg = $('#lb-img');
+let lbList = [], lbIdx = 0;
+function openLightbox(clickedItem) {
+  lbList = Array.from(document.querySelectorAll('.pg-item:not(.is-hidden) img'));
+  const img = clickedItem.querySelector('img');
+  lbIdx = Math.max(0, lbList.indexOf(img));
+  if (!lbList.length || !lb) return;
+  lbImg.src = lbList[lbIdx].src;
+  lbImg.alt = lbList[lbIdx].alt;
+  lb.classList.add('is-open');
+  lb.setAttribute('aria-hidden', 'false');
+}
+function closeLightbox() {
+  if (!lb) return;
+  lb.classList.remove('is-open');
+  lb.setAttribute('aria-hidden', 'true');
+}
+function stepLightbox(dir) {
+  if (!lbList.length) return;
+  lbIdx = (lbIdx + dir + lbList.length) % lbList.length;
+  lbImg.src = lbList[lbIdx].src;
+  lbImg.alt = lbList[lbIdx].alt;
+}
+document.querySelectorAll('.pg-item').forEach(it => {
+  it.addEventListener('click', () => openLightbox(it));
+  it.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(it); } });
+});
+if (lb) {
+  $('#lb-close').addEventListener('click', closeLightbox);
+  $('#lb-prev').addEventListener('click', e => { e.stopPropagation(); stepLightbox(-1); });
+  $('#lb-next').addEventListener('click', e => { e.stopPropagation(); stepLightbox(1); });
+  lb.addEventListener('click', e => { if (e.target === lb) closeLightbox(); });
+  window.addEventListener('keydown', e => {
+    if (!lb.classList.contains('is-open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') stepLightbox(-1);
+    if (e.key === 'ArrowRight') stepLightbox(1);
+  });
+}
 
 /* ---------- Floating Header / nav ---------- */
 const header = $('#header'), burger = $('#burger'), nav = $('#nav');
@@ -112,8 +162,8 @@ if (hasGSAP && !reduce) {
   // Process line
   gsap.to('.steps__progress', { scaleX: 1, ease: 'none', scrollTrigger: { trigger: '.steps', start: 'top 78%', end: 'bottom 60%', scrub: true } });
 
-  // Portfolio stagger
-  gsap.from('.pitem', { opacity: 0, y: 50, scale: .96, duration: 1.05, stagger: .08, ease: 'expo.out', scrollTrigger: { trigger: '.pgrid', start: 'top 86%' } });
+  // Gallery stagger
+  gsap.from('.pg-item', { opacity: 0, y: 44, scale: .96, duration: 1, stagger: .06, ease: 'expo.out', scrollTrigger: { trigger: '.pgallery', start: 'top 86%' } });
 
   // Active nav link
   document.querySelectorAll('main section[id]').forEach(sec => {
