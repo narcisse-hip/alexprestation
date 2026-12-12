@@ -5,19 +5,7 @@ const $ = (s, c = document) => c.querySelector(s);
 
 if (window.lucide) lucide.createIcons();
 
-/* ---------- Services pole filter & form pre-select ---------- */
-document.querySelectorAll('.spole').forEach(btn => btn.addEventListener('click', () => {
-  document.querySelectorAll('.spole').forEach(b => b.classList.remove('is-active'));
-  btn.classList.add('is-active');
-  const pole = btn.dataset.pole;
-  document.querySelectorAll('.scard').forEach(card => {
-    card.classList.toggle('is-hidden', pole !== 'all' && card.dataset.pole !== pole);
-  });
-  if (hasGSAP && !reduce) {
-    gsap.fromTo('.scard:not(.is-hidden)', { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: .65, stagger: .07, ease: 'expo.out', onComplete: () => ScrollTrigger.refresh() });
-  }
-}));
-
+/* ---------- Service CTA form pre-select ---------- */
 document.querySelectorAll('.scard__cta').forEach(link => link.addEventListener('click', () => {
   const select = $('#f-service');
   if (select && link.dataset.service) select.value = link.dataset.service;
@@ -149,15 +137,6 @@ if (hasGSAP && !reduce) {
     gsap.from(el, { opacity: 0, y: 36, duration: 1.05, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 90%' } });
   });
   ScrollTrigger.batch('.eyebrow:not(.hero__eyebrow)', { start: 'top 90%', onEnter: b => gsap.from(b, { opacity: 0, y: 12, duration: .85, ease: 'expo.out' }) });
-
-  // Parallax image & interactive engagement pillars
-  gsap.to('.abento__main-img img', { yPercent: -10, ease: 'none', scrollTrigger: { trigger: '.abento__media', scrub: true } });
-  document.querySelectorAll('.apillar').forEach(p => {
-    ['mouseenter', 'click'].forEach(ev => p.addEventListener(ev, () => {
-      document.querySelectorAll('.apillar').forEach(x => x.classList.remove('is-active'));
-      p.classList.add('is-active');
-    }));
-  });
 
   // Counter
   document.querySelectorAll('.counter').forEach(c => {

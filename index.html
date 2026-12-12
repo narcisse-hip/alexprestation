@@ -75,99 +75,69 @@
       </div>
     </div>
 
-    <!-- ============ 2. QUI SOMMES-NOUS ? (MODERN EDITORIAL STAGE) ============ -->
+    <!-- ============ 2. QUI SOMMES-NOUS ? (INSPIRED BY REFERENCE BENTO) ============ -->
     <section class="section about" id="apropos">
       <div class="container">
-        <div class="section__head section__head--center">
+        <div class="section__head section__head--center about__head">
           <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Qui sommes-nous ?</p>
-          <h2 class="title split">Un savoir-faire polyvalent au service de vos projets.</h2>
+          <h2 class="title about__statement reveal">
+            Un savoir-faire <span class="in-badge in-badge--orange" aria-hidden="true"><i data-lucide="zap"></i></span> polyvalent
+            <span class="about__muted">au service de <span class="in-badge in-badge--dark" aria-hidden="true"><i data-lucide="clapperboard"></i></span> vos projets.</span>
+          </h2>
+          <p class="section__intro reveal">Nous sommes une entreprise spécialisée dans les prestations techniques et audiovisuelles. Notre mission est d'apporter des solutions concrètes et adaptées aux besoins des particuliers et des professionnels.</p>
         </div>
 
-        <div class="abento">
-          <!-- Left: Dual-DNA layered visual composition -->
-          <div class="abento__media reveal">
-            <figure class="abento__main-img">
-              <img src="assets/img/real_video_prod.jpg" alt="Équipe de production audiovisuelle ALEXPRESTATION" loading="lazy" />
-              <span class="abento__dna"><i></i> Technique &amp; Audiovisuel</span>
-            </figure>
-            <figure class="abento__sub-img">
-              <img src="assets/img/hero_2_elec.jpg" alt="Expertise technique et électrique" loading="lazy" />
-            </figure>
-            <div class="abento__counter">
-              <strong>0<span class="counter" data-target="6">6</span></strong>
-              <span>Domaines d'expertise<br />réunis en un partenaire</span>
+        <div class="about-bento">
+          <!-- Colonne 1 : Carte photo avec encart blanc intégré en bas -->
+          <article class="acard acard--photo reveal">
+            <img src="assets/img/real_video_prod.jpg" alt="Équipe ALEXPRESTATION en intervention" loading="lazy" />
+            <div class="acard__photo-top">
+              <span class="acard__brand">ALEXPRESTATION</span>
+              <span class="acard__mini-icon"><i data-lucide="layers"></i></span>
             </div>
-          </div>
-
-          <!-- Right: Editorial manifesto & 6-domain dock -->
-          <div class="abento__story reveal">
-            <div class="abento__mission">
-              <span class="abento__tag">Notre mission</span>
-              <p>Nous sommes une entreprise spécialisée dans les prestations techniques et audiovisuelles. Notre mission est d'apporter des solutions concrètes et adaptées aux besoins des particuliers et des professionnels.</p>
-            </div>
-
-            <div class="abento__cols">
+            <div class="acard__inset">
+              <strong>0<span class="counter" data-target="6">6</span> <em>domaines</em></strong>
               <p>Grâce à notre polyvalence, nous intervenons dans plusieurs secteurs d'activité, allant des installations électriques et sanitaires aux travaux de forage, en passant par les systèmes de vidéosurveillance et les prestations audiovisuelles.</p>
-              <p>Notre priorité est de proposer un accompagnement sérieux, un travail de qualité et des prestations répondant aux attentes de chaque client.</p>
             </div>
+          </article>
 
-            <div class="abento__dock">
-              <div class="abento__icons" aria-label="Nos 6 domaines">
-                <span title="Électricité"><i data-lucide="zap"></i></span>
-                <span title="Plomberie"><i data-lucide="droplets"></i></span>
-                <span title="Forage"><i data-lucide="drill"></i></span>
-                <span title="Vidéosurveillance"><i data-lucide="cctv"></i></span>
-                <span title="Photographie"><i data-lucide="camera"></i></span>
-                <span title="Vidéographie"><i data-lucide="clapperboard"></i></span>
-              </div>
-              <a href="#services" class="abento__explore">Explorer nos 6 pôles <i data-lucide="arrow-up-right"></i></a>
+          <!-- Colonne 2 : Carte minimaliste grise claire -->
+          <article class="acard acard--soft reveal">
+            <span class="acard__label">Notre exigence de qualité</span>
+            <strong class="acard__big">100%</strong>
+            <div class="acard__cluster" aria-label="6 métiers complémentaires">
+              <span title="Électricité"><i data-lucide="zap"></i></span>
+              <span title="Plomberie"><i data-lucide="droplets"></i></span>
+              <span title="Forage"><i data-lucide="drill"></i></span>
+              <span title="Vidéosurveillance"><i data-lucide="cctv"></i></span>
+              <span title="Photographie"><i data-lucide="camera"></i></span>
+              <span class="acard__cluster-more" title="Vidéographie"><i data-lucide="clapperboard"></i></span>
             </div>
-          </div>
-        </div>
+            <p class="acard__quote">« Notre priorité est de proposer un accompagnement sérieux, un travail de qualité et des prestations répondant aux attentes de chaque client. »</p>
+          </article>
 
-        <!-- Bottom: Interactive 4-pillar commitments spotlight -->
-        <div class="aengage reveal">
-          <div class="aengage__head">
-            <span></span>
-            <h3>Nos engagements</h3>
-            <span></span>
+          <!-- Colonne 3 : Carte orange empilée + barre noire pure en bas -->
+          <div class="acard-stack reveal">
+            <article class="acard acard--orange">
+              <span class="acard__label">Nos engagements</span>
+              <ul class="acard__commits">
+                <li><i data-lucide="badge-check"></i><span>Professionnalisme dans chaque intervention.</span></li>
+                <li><i data-lucide="ruler"></i><span>Qualité et rigueur dans l'exécution.</span></li>
+                <li><i data-lucide="ear"></i><span>Écoute et compréhension des besoins.</span></li>
+                <li><i data-lucide="puzzle"></i><span>Solutions adaptées à chaque projet.</span></li>
+              </ul>
+            </article>
+            <a href="#contact" class="acard acard--bar" id="about-bar-cta">
+              <span>Particuliers &amp; Professionnels</span>
+              <strong>Devis gratuit <i data-lucide="arrow-up-right"></i></strong>
+            </a>
           </div>
-          <ul class="aengage__grid" id="engage-grid">
-            <li class="apillar is-active">
-              <div class="apillar__top">
-                <span class="apillar__icon"><i data-lucide="badge-check"></i></span>
-                <span class="apillar__num">01</span>
-              </div>
-              <p>Professionnalisme dans chaque intervention.</p>
-            </li>
-            <li class="apillar">
-              <div class="apillar__top">
-                <span class="apillar__icon"><i data-lucide="ruler"></i></span>
-                <span class="apillar__num">02</span>
-              </div>
-              <p>Qualité et rigueur dans l'exécution.</p>
-            </li>
-            <li class="apillar">
-              <div class="apillar__top">
-                <span class="apillar__icon"><i data-lucide="ear"></i></span>
-                <span class="apillar__num">03</span>
-              </div>
-              <p>Écoute et compréhension des besoins.</p>
-            </li>
-            <li class="apillar">
-              <div class="apillar__top">
-                <span class="apillar__icon"><i data-lucide="puzzle"></i></span>
-                <span class="apillar__num">04</span>
-              </div>
-              <p>Solutions adaptées à chaque projet.</p>
-            </li>
-          </ul>
         </div>
       </div>
     </section>
 
-    <!-- ============ 3. SERVICES ============ -->
-    <section class="section services dark" id="services">
+    <!-- ============ 3. SERVICES (WHITE BACKGROUND, ALL 6 DISPLAYED WITHOUT FILTERS) ============ -->
+    <section class="section services" id="services">
       <div class="container">
         <div class="section__head section__head--center">
           <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Nos domaines d'expertise</p>
@@ -175,17 +145,11 @@
           <p class="section__intro reveal">Découvrez nos différents domaines d'intervention. De la réalisation de vos installations techniques à la production de vos contenus audiovisuels, nous mettons nos compétences à votre disposition.</p>
         </div>
 
-        <div class="spoles reveal" role="tablist" aria-label="Filtrer par pôle">
-          <button class="spole is-active" data-pole="all" id="pole-all">Tous les domaines <span>06</span></button>
-          <button class="spole" data-pole="tech" id="pole-tech">Technique & Sécurité <span>04</span></button>
-          <button class="spole" data-pole="media" id="pole-media">Production Audiovisuelle <span>02</span></button>
-        </div>
-
         <div class="sgrid" id="services-grid">
           <!-- Service 1 : Électricité -->
-          <article class="scard reveal" data-pole="tech">
+          <article class="scard reveal">
             <div class="scard__media">
-              <img src="assets/img/hero_electric.jpg" alt="Électricité" loading="lazy" />
+              <img src="assets/img/hero_2_elec.jpg" alt="Électricité" loading="lazy" />
               <span class="scard__pill"><b>01</b> Électricité</span>
               <span class="scard__icon"><i data-lucide="zap"></i></span>
             </div>
@@ -207,7 +171,7 @@
           </article>
 
           <!-- Service 2 : Plomberie -->
-          <article class="scard reveal" data-pole="tech">
+          <article class="scard reveal">
             <div class="scard__media">
               <img src="assets/img/plumbing_work.jpg" alt="Plomberie" loading="lazy" />
               <span class="scard__pill"><b>02</b> Plomberie</span>
@@ -231,9 +195,9 @@
           </article>
 
           <!-- Service 3 : Forage -->
-          <article class="scard reveal" data-pole="tech">
+          <article class="scard reveal">
             <div class="scard__media">
-              <img src="assets/img/borehole_drilling.jpg" alt="Forage" loading="lazy" />
+              <img src="assets/img/hero_3_forage.jpg" alt="Forage" loading="lazy" />
               <span class="scard__pill"><b>03</b> Forage</span>
               <span class="scard__icon"><i data-lucide="drill"></i></span>
             </div>
@@ -255,9 +219,9 @@
           </article>
 
           <!-- Service 4 : Vidéosurveillance -->
-          <article class="scard reveal" data-pole="tech">
+          <article class="scard reveal">
             <div class="scard__media">
-              <img src="assets/img/cctv_camera.jpg" alt="Vidéosurveillance" loading="lazy" />
+              <img src="assets/img/hero_4_cctv.jpg" alt="Vidéosurveillance" loading="lazy" />
               <span class="scard__pill"><b>04</b> Vidéosurveillance</span>
               <span class="scard__icon"><i data-lucide="cctv"></i></span>
             </div>
@@ -279,9 +243,9 @@
           </article>
 
           <!-- Service 5 : Photographie -->
-          <article class="scard reveal" data-pole="media">
+          <article class="scard reveal">
             <div class="scard__media">
-              <img src="assets/img/photo_studio.jpg" alt="Photographie" loading="lazy" />
+              <img src="assets/img/real_event_photo.jpg" alt="Photographie" loading="lazy" />
               <span class="scard__pill"><b>05</b> Photographie</span>
               <span class="scard__icon"><i data-lucide="camera"></i></span>
             </div>
@@ -303,9 +267,9 @@
           </article>
 
           <!-- Service 6 : Vidéographie -->
-          <article class="scard reveal" data-pole="media">
+          <article class="scard reveal">
             <div class="scard__media">
-              <img src="assets/img/videographer_event.jpg" alt="Vidéographie" loading="lazy" />
+              <img src="assets/img/real_video_prod.jpg" alt="Vidéographie" loading="lazy" />
               <span class="scard__pill"><b>06</b> Vidéographie</span>
               <span class="scard__icon"><i data-lucide="clapperboard"></i></span>
             </div>
@@ -330,7 +294,7 @@
     </section>
 
     <!-- ============ 4. POURQUOI NOUS ============ -->
-    <section class="section why" id="pourquoi">
+    <section class="section why soft" id="pourquoi">
       <div class="container">
         <div class="section__head section__head--center">
           <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Notre différence</p>
@@ -348,7 +312,7 @@
     </section>
 
     <!-- ============ 5. RÉALISATIONS ============ -->
-    <section class="section portfolio soft" id="realisations">
+    <section class="section portfolio" id="realisations">
       <div class="container">
         <div class="section__head section__head--center">
           <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Nos réalisations</p>
@@ -396,7 +360,7 @@
     </section>
 
     <!-- ============ 6. MÉTHODE ============ -->
-    <section class="section process" id="methode">
+    <section class="section process soft" id="methode">
       <div class="container">
         <div class="section__head section__head--center">
           <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>Comment nous travaillons</p>
@@ -414,7 +378,7 @@
     </section>
 
     <!-- ============ 7. CLIENTS (ASYMMETRIC BENTO) ============ -->
-    <section class="section clients soft" id="clients">
+    <section class="section clients" id="clients">
       <div class="container">
         <div class="section__head section__head--center">
           <p class="eyebrow"><span class="eyebrow__dots"><i></i><i></i></span>À qui s'adressent nos services ?</p>
