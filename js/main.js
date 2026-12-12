@@ -150,8 +150,14 @@ if (hasGSAP && !reduce) {
   });
   ScrollTrigger.batch('.eyebrow:not(.hero__eyebrow)', { start: 'top 90%', onEnter: b => gsap.from(b, { opacity: 0, y: 12, duration: .85, ease: 'expo.out' }) });
 
-  // Parallax image
-  gsap.to('.about__visual img', { yPercent: -14, ease: 'none', scrollTrigger: { trigger: '.about__visual', scrub: true } });
+  // Parallax image & interactive engagement pillars
+  gsap.to('.abento__main-img img', { yPercent: -10, ease: 'none', scrollTrigger: { trigger: '.abento__media', scrub: true } });
+  document.querySelectorAll('.apillar').forEach(p => {
+    ['mouseenter', 'click'].forEach(ev => p.addEventListener(ev, () => {
+      document.querySelectorAll('.apillar').forEach(x => x.classList.remove('is-active'));
+      p.classList.add('is-active');
+    }));
+  });
 
   // Counter
   document.querySelectorAll('.counter').forEach(c => {
